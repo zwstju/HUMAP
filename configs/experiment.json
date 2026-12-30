@@ -1,0 +1,10 @@
+{
+  "sampling_seed": 42,
+  "per_class": {"pilot": 100, "main": 500},
+  "evaluation_k": [5,15,30],
+  "primary_k": 15,
+  "distance": "euclidean",
+  "pbmc_pcs": 30,
+  "dataset_names": ["fashion","mnist","pbmc"],
+  "method_names": ["humap","umap","tsne"]
+}

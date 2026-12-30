@@ -1,0 +1,578 @@
+[
+ {
+  "id": "M000",
+  "source_id": "M000",
+  "label": "Shirt",
+  "row": 0
+ },
+ {
+  "id": "M001",
+  "source_id": "M001",
+  "label": "Shirt",
+  "row": 1
+ },
+ {
+  "id": "M002",
+  "source_id": "M002",
+  "label": "Shirt",
+  "row": 2
+ },
+ {
+  "id": "M003",
+  "source_id": "M003",
+  "label": "Shirt",
+  "row": 3
+ },
+ {
+  "id": "M004",
+  "source_id": "M004",
+  "label": "Shirt",
+  "row": 4
+ },
+ {
+  "id": "M005",
+  "source_id": "M005",
+  "label": "Shirt",
+  "row": 5
+ },
+ {
+  "id": "M006",
+  "source_id": "M006",
+  "label": "Shirt",
+  "row": 6
+ },
+ {
+  "id": "M007",
+  "source_id": "M007",
+  "label": "Shirt",
+  "row": 7
+ },
+ {
+  "id": "M008",
+  "source_id": "M008",
+  "label": "Shirt",
+  "row": 8
+ },
+ {
+  "id": "M009",
+  "source_id": "M009",
+  "label": "Shirt",
+  "row": 9
+ },
+ {
+  "id": "M010",
+  "source_id": "M010",
+  "label": "Shirt",
+  "row": 10
+ },
+ {
+  "id": "M011",
+  "source_id": "M011",
+  "label": "Shirt",
+  "row": 11
+ },
+ {
+  "id": "M012",
+  "source_id": "M012",
+  "label": "Shirt",
+  "row": 12
+ },
+ {
+  "id": "M013",
+  "source_id": "M013",
+  "label": "Shirt",
+  "row": 13
+ },
+ {
+  "id": "M014",
+  "source_id": "M014",
+  "label": "Shirt",
+  "row": 14
+ },
+ {
+  "id": "M015",
+  "source_id": "M015",
+  "label": "Shirt",
+  "row": 15
+ },
+ {
+  "id": "M016",
+  "source_id": "M016",
+  "label": "Shirt",
+  "row": 16
+ },
+ {
+  "id": "M017",
+  "source_id": "M017",
+  "label": "Shirt",
+  "row": 17
+ },
+ {
+  "id": "M018",
+  "source_id": "M018",
+  "label": "Shirt",
+  "row": 18
+ },
+ {
+  "id": "M019",
+  "source_id": "M019",
+  "label": "Shirt",
+  "row": 19
+ },
+ {
+  "id": "M020",
+  "source_id": "M020",
+  "label": "Shirt",
+  "row": 20
+ },
+ {
+  "id": "M021",
+  "source_id": "M021",
+  "label": "Shirt",
+  "row": 21
+ },
+ {
+  "id": "M022",
+  "source_id": "M022",
+  "label": "Shirt",
+  "row": 22
+ },
+ {
+  "id": "M023",
+  "source_id": "M023",
+  "label": "Shirt",
+  "row": 23
+ },
+ {
+  "id": "M024",
+  "source_id": "M024",
+  "label": "Shirt",
+  "row": 24
+ },
+ {
+  "id": "M025",
+  "source_id": "M025",
+  "label": "Shirt",
+  "row": 25
+ },
+ {
+  "id": "M026",
+  "source_id": "M026",
+  "label": "Shirt",
+  "row": 26
+ },
+ {
+  "id": "M027",
+  "source_id": "M027",
+  "label": "Shirt",
+  "row": 27
+ },
+ {
+  "id": "M028",
+  "source_id": "M028",
+  "label": "Shirt",
+  "row": 28
+ },
+ {
+  "id": "M029",
+  "source_id": "M029",
+  "label": "Shirt",
+  "row": 29
+ },
+ {
+  "id": "M030",
+  "source_id": "M030",
+  "label": "Shirt",
+  "row": 30
+ },
+ {
+  "id": "M031",
+  "source_id": "M031",
+  "label": "Shirt",
+  "row": 31
+ },
+ {
+  "id": "M032",
+  "source_id": "M032",
+  "label": "T-shirt/top",
+  "row": 32
+ },
+ {
+  "id": "M033",
+  "source_id": "M033",
+  "label": "T-shirt/top",
+  "row": 33
+ },
+ {
+  "id": "M034",
+  "source_id": "M034",
+  "label": "T-shirt/top",
+  "row": 34
+ },
+ {
+  "id": "M035",
+  "source_id": "M035",
+  "label": "T-shirt/top",
+  "row": 35
+ },
+ {
+  "id": "M036",
+  "source_id": "M036",
+  "label": "T-shirt/top",
+  "row": 36
+ },
+ {
+  "id": "M037",
+  "source_id": "M037",
+  "label": "T-shirt/top",
+  "row": 37
+ },
+ {
+  "id": "M038",
+  "source_id": "M038",
+  "label": "T-shirt/top",
+  "row": 38
+ },
+ {
+  "id": "M039",
+  "source_id": "M039",
+  "label": "T-shirt/top",
+  "row": 39
+ },
+ {
+  "id": "M040",
+  "source_id": "M040",
+  "label": "T-shirt/top",
+  "row": 40
+ },
+ {
+  "id": "M041",
+  "source_id": "M041",
+  "label": "T-shirt/top",
+  "row": 41
+ },
+ {
+  "id": "M042",
+  "source_id": "M042",
+  "label": "T-shirt/top",
+  "row": 42
+ },
+ {
+  "id": "M043",
+  "source_id": "M043",
+  "label": "T-shirt/top",
+  "row": 43
+ },
+ {
+  "id": "M044",
+  "source_id": "M044",
+  "label": "T-shirt/top",
+  "row": 44
+ },
+ {
+  "id": "M045",
+  "source_id": "M045",
+  "label": "T-shirt/top",
+  "row": 45
+ },
+ {
+  "id": "M046",
+  "source_id": "M046",
+  "label": "T-shirt/top",
+  "row": 46
+ },
+ {
+  "id": "M047",
+  "source_id": "M047",
+  "label": "T-shirt/top",
+  "row": 47
+ },
+ {
+  "id": "M048",
+  "source_id": "M048",
+  "label": "T-shirt/top",
+  "row": 48
+ },
+ {
+  "id": "M049",
+  "source_id": "M049",
+  "label": "T-shirt/top",
+  "row": 49
+ },
+ {
+  "id": "M050",
+  "source_id": "M050",
+  "label": "T-shirt/top",
+  "row": 50
+ },
+ {
+  "id": "M051",
+  "source_id": "M051",
+  "label": "T-shirt/top",
+  "row": 51
+ },
+ {
+  "id": "M052",
+  "source_id": "M052",
+  "label": "T-shirt/top",
+  "row": 52
+ },
+ {
+  "id": "M053",
+  "source_id": "M053",
+  "label": "T-shirt/top",
+  "row": 53
+ },
+ {
+  "id": "M054",
+  "source_id": "M054",
+  "label": "T-shirt/top",
+  "row": 54
+ },
+ {
+  "id": "M055",
+  "source_id": "M055",
+  "label": "T-shirt/top",
+  "row": 55
+ },
+ {
+  "id": "M056",
+  "source_id": "M056",
+  "label": "T-shirt/top",
+  "row": 56
+ },
+ {
+  "id": "M057",
+  "source_id": "M057",
+  "label": "T-shirt/top",
+  "row": 57
+ },
+ {
+  "id": "M058",
+  "source_id": "M058",
+  "label": "T-shirt/top",
+  "row": 58
+ },
+ {
+  "id": "M059",
+  "source_id": "M059",
+  "label": "T-shirt/top",
+  "row": 59
+ },
+ {
+  "id": "M060",
+  "source_id": "M060",
+  "label": "T-shirt/top",
+  "row": 60
+ },
+ {
+  "id": "M061",
+  "source_id": "M061",
+  "label": "T-shirt/top",
+  "row": 61
+ },
+ {
+  "id": "M062",
+  "source_id": "M062",
+  "label": "T-shirt/top",
+  "row": 62
+ },
+ {
+  "id": "M063",
+  "source_id": "M063",
+  "label": "T-shirt/top",
+  "row": 63
+ },
+ {
+  "id": "M064",
+  "source_id": "M064",
+  "label": "Sneaker",
+  "row": 64
+ },
+ {
+  "id": "M065",
+  "source_id": "M065",
+  "label": "Sneaker",
+  "row": 65
+ },
+ {
+  "id": "M066",
+  "source_id": "M066",
+  "label": "Sneaker",
+  "row": 66
+ },
+ {
+  "id": "M067",
+  "source_id": "M067",
+  "label": "Sneaker",
+  "row": 67
+ },
+ {
+  "id": "M068",
+  "source_id": "M068",
+  "label": "Sneaker",
+  "row": 68
+ },
+ {
+  "id": "M069",
+  "source_id": "M069",
+  "label": "Sneaker",
+  "row": 69
+ },
+ {
+  "id": "M070",
+  "source_id": "M070",
+  "label": "Sneaker",
+  "row": 70
+ },
+ {
+  "id": "M071",
+  "source_id": "M071",
+  "label": "Sneaker",
+  "row": 71
+ },
+ {
+  "id": "M072",
+  "source_id": "M072",
+  "label": "Sneaker",
+  "row": 72
+ },
+ {
+  "id": "M073",
+  "source_id": "M073",
+  "label": "Sneaker",
+  "row": 73
+ },
+ {
+  "id": "M074",
+  "source_id": "M074",
+  "label": "Sneaker",
+  "row": 74
+ },
+ {
+  "id": "M075",
+  "source_id": "M075",
+  "label": "Sneaker",
+  "row": 75
+ },
+ {
+  "id": "M076",
+  "source_id": "M076",
+  "label": "Sneaker",
+  "row": 76
+ },
+ {
+  "id": "M077",
+  "source_id": "M077",
+  "label": "Sneaker",
+  "row": 77
+ },
+ {
+  "id": "M078",
+  "source_id": "M078",
+  "label": "Sneaker",
+  "row": 78
+ },
+ {
+  "id": "M079",
+  "source_id": "M079",
+  "label": "Sneaker",
+  "row": 79
+ },
+ {
+  "id": "M080",
+  "source_id": "M080",
+  "label": "Sneaker",
+  "row": 80
+ },
+ {
+  "id": "M081",
+  "source_id": "M081",
+  "label": "Sneaker",
+  "row": 81
+ },
+ {
+  "id": "M082",
+  "source_id": "M082",
+  "label": "Sneaker",
+  "row": 82
+ },
+ {
+  "id": "M083",
+  "source_id": "M083",
+  "label": "Sneaker",
+  "row": 83
+ },
+ {
+  "id": "M084",
+  "source_id": "M084",
+  "label": "Sneaker",
+  "row": 84
+ },
+ {
+  "id": "M085",
+  "source_id": "M085",
+  "label": "Sneaker",
+  "row": 85
+ },
+ {
+  "id": "M086",
+  "source_id": "M086",
+  "label": "Sneaker",
+  "row": 86
+ },
+ {
+  "id": "M087",
+  "source_id": "M087",
+  "label": "Sneaker",
+  "row": 87
+ },
+ {
+  "id": "M088",
+  "source_id": "M088",
+  "label": "Sneaker",
+  "row": 88
+ },
+ {
+  "id": "M089",
+  "source_id": "M089",
+  "label": "Sneaker",
+  "row": 89
+ },
+ {
+  "id": "M090",
+  "source_id": "M090",
+  "label": "Sneaker",
+  "row": 90
+ },
+ {
+  "id": "M091",
+  "source_id": "M091",
+  "label": "Sneaker",
+  "row": 91
+ },
+ {
+  "id": "M092",
+  "source_id": "M092",
+  "label": "Sneaker",
+  "row": 92
+ },
+ {
+  "id": "M093",
+  "source_id": "M093",
+  "label": "Sneaker",
+  "row": 93
+ },
+ {
+  "id": "M094",
+  "source_id": "M094",
+  "label": "Sneaker",
+  "row": 94
+ },
+ {
+  "id": "M095",
+  "source_id": "M095",
+  "label": "Sneaker",
+  "row": 95
+ }
+]

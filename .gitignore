@@ -16,3 +16,8 @@ results/
 
 /web/public/real/
 /ui-temp/
+
+# Local evidence delivery: real screenshots, reports and generated browser artifacts.
+/delivery/
+/output/
+/.playwright-cli/

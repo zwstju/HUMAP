@@ -1,0 +1,62 @@
+* { box-sizing: border-box }
+body {
+  background: #f1f4f6; color: #173146; margin: 0 auto; max-width: 1440px;
+  padding: 2vw; font: 14px/1.6 system-ui, -apple-system, sans-serif;
+}
+h1 { margin: 2px 0 0; font-size: 24px }
+.eyebrow { font-size: 12px; color: #536b7a; letter-spacing: .04em }
+header { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 12px }
+.toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
+.group { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: #536b7a }
+.sel { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #536b7a }
+select { padding: 6px 10px; border: 1px solid #dbe4e9; border-radius: 6px; background: white; color: #173146; font: inherit }
+button { background: #edf3f6; padding: 6px 12px; cursor: pointer; border: 0; border-radius: 6px; color: #284255; font: inherit }
+button:hover:not(:disabled) { background: #d2e8e6 }
+button:disabled { opacity: .45; cursor: not-allowed }
+.chip.on, .node.on, .qrow.on { background: #076e65 !important; color: white }
+.mini { padding: 4px 9px; font-size: 12px; background: #f6f8fa; border: 1px solid #dbe4e9 }
+.owner { color: #a65528; font-weight: 600; font-size: 12px; margin-left: 8px }
+.notice { padding: 10px 15px; background: #173146; color: white; margin-bottom: 14px; border-radius: 8px; font-size: 13px }
+.loading { padding: 40px; text-align: center; color: #536b7a }
+.loading.error { color: #c83220 }
+.layout { display: grid; grid-template-columns: 220px 1fr; gap: 12px; align-items: start }
+.bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px }
+.panel, .stage { padding: 16px; background: white; border: 1px solid #dbe4e9; border-radius: 12px; min-width: 0 }
+.panel-title { font-size: 15px; font-weight: 600; margin-bottom: 6px }
+.path { color: #536b7a; font-size: 13px; margin: 4px 0 10px }
+.tree { display: flex; flex-direction: column; gap: 6px }
+.node { text-align: left; width: 100%; padding: 7px 10px }
+.node.child { margin-left: 12px }
+.coverage { margin-top: 10px; font-size: 13px; color: #076e65; font-weight: 600 }
+hr { border: 0; border-top: 1px solid #dbe4e9; margin: 14px 0 }
+.sample { margin: 8px 0; font-size: 14px }
+.muted { font-size: 12px; color: #536b7a; margin: 5px 0 }
+.legend-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
+.legend-row b { font-size: 15px }
+.count { font-weight: 600; color: #076e65; margin-left: 6px }
+.hint { font-size: 12px; color: #536b7a; margin-top: 6px }
+.hint .cat span { margin-right: 10px }
+.hint .scale { margin-left: 10px; vertical-align: middle }
+.ramp { display: inline-block; width: 90px; height: 10px; background: linear-gradient(90deg, #ffebb4, #c83220); vertical-align: middle }
+.charts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 12px }
+.chart-card { background: #f6f8fa; border-radius: 8px; padding: 8px 6px }
+.chart-head { display: flex; align-items: center; justify-content: space-between; padding: 0 6px }
+.chart-foot { font-size: 11px; color: #536b7a; padding: 2px 8px; min-height: 20px; text-align: center }
+svg.plot { width: 100%; display: block; touch-action: none; cursor: crosshair }
+svg.plot circle { cursor: pointer }
+.method-line { margin-top: 10px; font-size: 12px; color: #536b7a }
+.qrow { display: grid; grid-template-columns: 1.2fr repeat(3, 1fr); gap: 9px; align-items: center; width: 100%; margin: 6px 0; padding: 7px 10px; text-align: left; background: #f6f8fa }
+.qrow.qhead { background: transparent; cursor: default; font-size: 12px; color: #536b7a }
+.qrow.qhead:hover { background: transparent }
+.qrow span { display: flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums }
+.qrow i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; flex: none }
+.qrow i.bar { height: 6px; border-radius: 5px; background: #ed9362; flex: 1; max-width: 70px }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+.sub { font-weight: 600; font-size: 13px; margin-bottom: 4px }
+.n { padding: 5px 6px; border-bottom: 1px solid #edf3f6; font-size: 12px; cursor: pointer; font-variant-numeric: tabular-nums }
+.n:hover { background: #ecf4f4 }
+.tag { float: right; color: #a65528; font-weight: 600 }
+footer { margin-top: 14px; font-size: 12px; color: #536b7a }
+@media (max-width: 900px) {
+  .layout, .bottom, .charts { grid-template-columns: 1fr }
+}

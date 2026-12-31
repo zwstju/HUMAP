@@ -1,5 +1,6 @@
 import { useEffect, useState, type CSSProperties } from 'react'
 import type { Sample } from '../contract'
+import { resource, imageUrl } from '../store/assets'
 
 /**
  * 样本卡片：输入一个样本 ID，显示原图、类别和原始索引。
@@ -30,8 +31,8 @@ function loadData(baseUrl: string): Promise<Loaded> {
   const hit = cache.get(key)
   if (hit) return hit
   const job = Promise.all([
-    fetch(`${key}/manifest.json`),
-    fetch(`${key}/samples.json`),
+    resource(`${key}/manifest.json`),
+    resource(`${key}/samples.json`),
   ]).then(async ([mRes, sRes]) => {
     if (!mRes.ok || !sRes.ok) {
       throw new Error(`样本数据读取失败（manifest ${mRes.status}，samples ${sRes.status}）`)
@@ -140,7 +141,7 @@ export function SampleCard({ id, baseUrl = '/fixture' }: SampleCardProps) {
   const synthetic = manifest.synthetic === true
   const isImageSet = (dataset === 'fashion' || dataset === 'mnist') && !synthetic
   const isPbmc = dataset === 'pbmc'
-  const imageSrc = `${base}/images/${sample.id}.png`
+  const imageSrc = imageUrl(base, sample.id)
 
   return (
     <div style={boxStyle} className="sample-card" data-sample-id={sample.id}>

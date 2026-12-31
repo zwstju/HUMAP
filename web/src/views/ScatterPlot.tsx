@@ -3,7 +3,9 @@
 import React, { useMemo, useRef, useState } from 'react'
 import type { Method, Point } from '../contract'
 import { useStore } from '../store/StoreProvider'
-import { LABEL_CN, LABELS, METHOD_NAMES, PALETTE, labelIndex } from '../store/data'
+import { LABEL_CN, METHOD_NAMES } from '../store/data'
+
+import { classColor, composition, expandBrush } from './hierarchy'
 
 const W = 270
 const H = 250
@@ -15,10 +17,16 @@ const errorColor = (v: number) =>
 type Props = { method: Method; index: number }
 
 export function ScatterPlot({ method, index }: Props) {
-  const { state, actions, derived } = useStore()
+  const { state, actions, derived, data, locatedId } = useStore()
   const svgRef = useRef<SVGSVGElement>(null)
   const [drag, setDrag] = useState<{ x: number; y: number; w: number; h: number } | null>(null)
   const vp = state.viewports[method]
+  React.useEffect(()=>{
+    const target=svgRef.current
+    const preventScroll=(e:WheelEvent)=>e.preventDefault()
+    target?.addEventListener('wheel',preventScroll,{passive:false})
+    return ()=>target?.removeEventListener('wheel',preventScroll)
+  },[])
 
   const points = derived.points[method]
   const active = useMemo(() => new Set(derived.activeIds), [derived.activeIds])
@@ -35,7 +43,30 @@ export function ScatterPlot({ method, index }: Props) {
     const scale = (Math.min(W, H) - 2 * PAD) / span
     return { cx, cy, scale }
   }, [points])
+  const upper=method==='humap' && state.level>0
+  const related=useMemo(()=>new Set(derived.projection.filter(p=>p.related)
+    .map(({point:p})=>p.level?p.node_id:p.id!)),[derived.projection])
+  const lit=useMemo(()=>upper ? new Set(derived.projection.filter(n=>n.highlighted)
+    .map(n=>n.point.node_id)) : active,[upper,derived.projection,active])
+  const indexData=data!.index
+  const members=(key:string)=>upper?indexData.branches.get(key)!.member_ids:[key]
+  const marked=(key:string,id:string|null)=>!!id && (upper?members(key).includes(id):key===id)
+  const ordered=useMemo(()=>points.slice().sort((a,b)=>{
+    const rank=(id:string)=>Number(lit.has(id))+2*Number(marked(id,state.focusId))+4*Number(marked(id,locatedId))
+    return rank(a.id)-rank(b.id)
+  }),[points,lit,state.focusId,locatedId])
   if (!geom) return null
+  const sizes=points.length>1000 ? 1.4 : points.length>250 ? 2.2 : 4.2
+  function fitSelection(){
+    const selected=points.filter(p=>lit.has(p.id))
+    if (!selected.length || !geom) return
+    const xs=selected.map(p=>p.x),ys=selected.map(p=>p.y)
+    const minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys)
+    const span=Math.max(maxX-minX,maxY-minY)
+    const scale=span?Math.min(100,(H-60)/(geom.scale*span)):5
+    actions.setViewport(method,{x:(geom.cx-(minX+maxX)/2)*geom.scale*scale,
+      y:((minY+maxY)/2-geom.cy)*geom.scale*scale,scale})
+  }
 
   const toScreen = (p: Point) => ({
     x: W / 2 + (p.x - geom.cx) * geom.scale * (vp?.scale ?? 1) + (vp?.x ?? 0),
@@ -56,7 +87,7 @@ export function ScatterPlot({ method, index }: Props) {
     const a = xy(e)
     svgRef.current?.setPointerCapture(e.pointerId)
     const target = e.target as Element
-    const id = target.getAttribute('data-id') ?? undefined
+    const id = target.closest('[data-id]')?.getAttribute('data-id') ?? undefined
     setDrag({ x: a.x, y: a.y, w: 0, h: 0 })
     ;(svgRef.current as unknown as { __down?: { a: typeof a; id?: string } }).__down = { a, id }
   }
@@ -88,106 +119,80 @@ export function ScatterPlot({ method, index }: Props) {
       const ids = points
         .filter((p) => {
           const s = toScreen(p)
-          return s.x >= x0 && s.x <= x1 && s.y >= y0 && s.y <= y1
+          return (!upper || related.has(p.id)) && s.x >= x0 && s.x <= x1 && s.y >= y0 && s.y <= y1
         })
         .map((p) => p.id)
-      actions.brush(ids)
-      actions.filterClass(null)
-    } else if (down.id && derived.baseIds.includes(down.id)) {
+      actions.brush(upper?expandBrush(indexData,ids):ids)
+    } else if (down.id && upper && related.has(down.id)) {
+      actions.drill(indexData.branches.get(down.id)!)
+    } else if (down.id && active.has(down.id)) {
       actions.focus(down.id)
       actions.changeMethod(method)
     }
   }
 
   const onWheel = (e: React.WheelEvent<SVGSVGElement>) => {
-    e.preventDefault()
-    const cur = vp?.scale ?? 1
-    const next = Math.min(4, Math.max(0.5, cur * (e.deltaY < 0 ? 1.15 : 1 / 1.15)))
-    actions.setViewport(method, { x: vp?.x ?? 0, y: vp?.y ?? 0, scale: next })
+    const cur=vp?.scale??1
+    const scale=Math.min(100,Math.max(.5,cur*(e.deltaY<0?1.15:1/1.15)))
+    const el=e.currentTarget
+    const pt=el.createSVGPoint()
+    pt.x=e.clientX;pt.y=e.clientY
+    const center=pt.matrixTransform(el.getScreenCTM()!.inverse())
+    const shift=(delta:number,offset:number)=>delta+(offset-delta)*scale/cur
+    actions.setViewport(method,{x:shift(center.x-W/2,vp?.x??0),y:shift(center.y-H/2,vp?.y??0),scale})
   }
-
-  const ordered = useMemo(
-    () => points.slice().sort((a, b) => Number(a.id === state.focusId) - Number(b.id === state.focusId)),
-    [points, state.focusId],
-  )
-
+  const caption=(id:string)=>{
+    if(upper){
+      const breakdown=composition(members(id),indexData).map(p=>(LABEL_CN[p.label]??p.label)+' '+p.n)
+      return id+' · 覆盖 '+members(id).length+' · '+breakdown.join(' / ')
+    }
+    const label=derived.labelOf(id)
+    return id+' · '+(LABEL_CN[label]??label)+' · 误差 '+Math.round(derived.errorOf(id,method,state.k)*100)+'%'
+  }
   return (
-    <div className="chart-card">
+    <section className="chart-card" data-method={method} data-count={lit.size}>
       <div className="chart-head">
-        <button
-          className={`chip ${state.method === method ? 'on' : ''}`}
-          onClick={() => actions.changeMethod(method)}
-          title="设为当前评价方法（影响近邻与误差着色）"
-        >
-          {METHOD_NAMES[index]}
+        <button className={state.method===method?'chip on':'chip'} onClick={()=>actions.changeMethod(method)}>
+          {METHOD_NAMES[index]} · L{method==='humap'?state.level:0}
         </button>
-        <button className="mini" onClick={() => actions.setViewport(method, { x: 0, y: 0, scale: 1 })} title="复位缩放">
-          适配
-        </button>
+        <button className="mini" disabled={!lit.size} onClick={fitSelection}>放大选区</button>
+        <button className="mini" onClick={()=>actions.setViewport(method,{x:0,y:0,scale:1})}>适配</button>
       </div>
-      <svg
-        ref={svgRef}
-        viewBox={`0 0 ${W} ${H}`}
-        onPointerDown={onPointerDown}
-        onPointerMove={onPointerMove}
-        onPointerUp={onPointerUp}
-        onWheel={onWheel}
-        className="plot"
-      >
-        {ordered.map((p) => {
-          const s = toScreen(p)
-          const v = derived.errorOf(p.id, method, state.k)
-          const color =
-            state.colorMode === 'error'
-              ? errorColor(v)
-              : PALETTE[labelIndex(derived.labelOf(p.id))] ?? '#888'
-          const isFocus = p.id === state.focusId
-          const isHover = p.id === state.hoverId
-          const on = active.has(p.id)
-          return (
-            <circle
-              key={p.id}
-              data-id={p.id}
-              cx={s.x}
-              cy={s.y}
-              r={isFocus ? 7 : isHover ? 5.5 : 4.3}
-              opacity={on ? 1 : 0.12}
-              fill={color}
-              stroke={isFocus ? '#122936' : 'white'}
-              strokeWidth={isFocus ? 2.5 : 0.7}
-              onMouseEnter={() => actions.hover(p.id)}
-              onMouseLeave={() => actions.hover(null)}
-            >
-              <title>
-                {p.id} · {LABEL_CN[derived.labelOf(p.id)] ?? derived.labelOf(p.id)} · 误差 {Math.round(v * 100)}%
-              </title>
-            </circle>
-          )
+      <svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={()=>setDrag(null)}
+        onWheel={onWheel} className="plot" aria-label={METHOD_NAMES[index]+' 投影'} data-scale={vp?.scale??1}>
+        {ordered.map(p=>{
+          const {x,y}=toScreen(p)
+          const hit=lit.has(p.id)
+          const focus=marked(p.id,state.focusId)
+          const hover=marked(p.id,state.hoverId)||marked(p.id,locatedId)
+          const parts=upper?composition(members(p.id),indexData):[]
+          const r=upper?Math.min(9,3+Math.sqrt(members(p.id).length)*.6):
+            (hit && lit.size<100 ? Math.max(3.2,sizes) : sizes)
+          const fill=upper?classColor(indexData,parts[0].label):state.colorMode==='error'?
+            errorColor(derived.errorOf(p.id,method,state.k)):classColor(indexData,derived.labelOf(p.id))
+          let angle=-Math.PI/2
+          return <g key={p.id} data-id={p.id} data-active={hit} data-focus={focus} data-locate={hover}
+            opacity={hit||hover||focus?1:.12} onMouseEnter={()=>{if(!upper)actions.hover(p.id)}}
+            onMouseLeave={()=>actions.hover(null)}>
+            <title>{caption(p.id)}</title>
+            <circle cx={x} cy={y} r={r} fill={hit||hover||focus?fill:'#758c9d'} stroke="white" strokeWidth={r<2?.2:.55}/>
+            {(hit||hover||focus) && parts.length>1 && parts.map(part=>{
+              const a=angle, delta=2*Math.PI*part.n/members(p.id).length
+              angle+=delta
+              return <path key={part.label} fill={classColor(indexData,part.label)}
+                d={`M${x},${y} L${x+r*Math.cos(a)},${y+r*Math.sin(a)} A${r},${r} 0 ${delta>Math.PI?1:0} 1 ${x+r*Math.cos(angle)},${y+r*Math.sin(angle)} Z`}/>
+            })}
+            {(hover||focus) && <circle cx={x} cy={y} r={r+2} fill="none" stroke={focus?'#142f44':'#dd610f'} strokeWidth="1.7"/>}
+            {upper && hit && lit.size<=12 && <text x={x} y={y-r-3} textAnchor="middle" fontSize={8}
+              fill="#16364a" stroke="white" strokeWidth={2} paintOrder="stroke">{p.id}</text>}
+          </g>
         })}
-        {drag && drag.w > 2 && drag.h > 2 && (
-          <rect
-            x={drag.x}
-            y={drag.y}
-            width={drag.w}
-            height={drag.h}
-            fill="#15726922"
-            stroke="#157269"
-            strokeWidth={1}
-          />
-        )}
+        {drag && <rect x={drag.x} y={drag.y} width={drag.w} height={drag.h} fill="#15726922" stroke="#157269" pointerEvents="none"/>}
       </svg>
-      <div className="chart-foot">
-        {state.hoverId ? (
-          <span>
-            悬停 {state.hoverId} · {LABEL_CN[derived.labelOf(state.hoverId)] ?? derived.labelOf(state.hoverId)} ·{' '}
-            {METHOD_NAMES[index]} 误差 {Math.round(derived.errorOf(state.hoverId, method, state.k) * 100)}%
-          </span>
-        ) : (
-          <span>{LABELS.map((l, i) => (
-            <span key={l} style={{ color: PALETTE[i], marginRight: 8 }}>● {LABEL_CN[l]}</span>
-          ))}</span>
-        )}
+      <div className="chart-foot">{lit.size} / {points.length} {upper?'个代表点 · 扇区为类别组成':'个样本'}
+        {!upper && state.hoverId && <div>{caption(state.hoverId)}</div>}
       </div>
-    </div>
+    </section>
   )
 }

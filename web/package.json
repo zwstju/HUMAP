@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "build": "tsc -b && vite build && vite build --mode neighbor",
+    "preview": "vite preview",
+    "test": "node tests/hierarchy.cjs && node --experimental-strip-types --test src/evidence/neighbors.test.ts"
   },
   "dependencies": {
     "echarts": "^5.5.1",

@@ -60,3 +60,58 @@ footer { margin-top: 14px; font-size: 12px; color: #536b7a }
 @media (max-width: 900px) {
   .layout, .bottom, .charts { grid-template-columns: 1fr }
 }
+
+.mainbar {gap:10px}
+.mainbar h1 {display:flex;align-items:center;gap:10px;color:#126c66}
+.mainbar h1 span {font-size:18px;color:#18354b}
+.notice {display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.layout {grid-template-columns:minmax(250px,20%) minmax(0,1fr);margin-bottom:14px}
+.left-rail {display:grid; gap:10px; min-width:0}
+.left-rail .hv {border:1px solid #dbe4e9;border-radius:12px;overflow:hidden}
+.left-rail .hv-tree {max-height:330px}
+.left-rail header {margin:0}
+.toolbar .chip {padding:5px 8px}
+.legend-row form {display:flex;align-items:center}
+.legend-row input {font:inherit;padding:4px 9px;border:1px solid #d6e1e6;border-radius:6px;width:211px}
+.legend-row .mini {font-size:13px}
+.legend-row [role=alert] {color:#982900}
+.chart-head {gap:4px;flex-wrap:wrap}
+.chart-head .mini {padding:4px 6px}
+.chart-head .chip {font-size:13px;padding:4px 7px;margin-right:auto}
+.chart-foot {color:#415b6e;overflow-wrap:anywhere}
+.chart-card {background:#f4f8fa}
+.cat {display:flex;gap:4px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.cat button {font-size:12px;background:white;padding:3px 6px;color:#2d495b}
+.cat button[aria-pressed=true] {outline:1px solid #0b766c;background:#e2f2ef}
+.cat button i {display:inline-block;width:9px;height:9px;margin-right:4px;border-radius:50%}
+.method-line {display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#3d5c6d}
+.samples {font-size:13px; margin:9px 0}
+.samples summary {cursor:pointer; color:#006e66}
+.samples>div {display:flex;gap:6px;flex-wrap:wrap;max-height:155px;overflow:auto;margin-top:8px}
+.stage .panel {border:0;border-top:1px solid #d7e2e6;border-radius:0;padding:12px 0 0}
+.stage .qrow {font-size:13px;margin:4px 0;padding:5px 8px;grid-template-columns:1.3fr repeat(3,1fr)}
+.stage .qrow i.bar {max-width:unset}
+.chart-card g[data-id] {cursor:pointer}
+.neighbor-view h3 {overflow-wrap:anywhere}
+.app .neighbor-view button {color:inherit}
+.app .neighbor-view .neighbor-row {background:#fff;text-align:left}
+.app .neighbor-view button:hover {background:#e2eeea}
+button:focus-visible,summary:focus-visible {outline:2px solid #2676bb;outline-offset:1px}
+@media(max-width:1040px){.layout {grid-template-columns:245px minmax(0,1fr)}.chart-head .chip{width:100%}}
+@media(max-width:900px){.layout,.charts {grid-template-columns:minmax(0,1fr)}.left-rail .hv-tree{max-height:210px}
+.chart-head .chip{width:auto}.toolbar,.mainbar,.cat{gap:6px}.notice{padding:8px 12px}.stage {padding:10px}
+.stage .qrow {gap:4px;font-size:11px;grid-template-columns:1.5fr repeat(3,1fr);padding:5px 3px;overflow-wrap:anywhere}
+.stage .qrow span {gap:3px}.stage .qrow i.bar {min-width:0}.neighbor-view{padding:12px}.mainbar select {max-width:77vw}
+.legend-row input{max-width:64vw}}
+
+.branch-report{background:white;border:1px solid #d8e3eb;border-radius:8px;margin:10px 0;padding:12px;font-size:13px;color:#243e50}
+.branch-report summary{cursor:pointer;font-weight:650;color:#14576a}
+.branch-report p{line-height:1.6;margin:9px 0}
+.branch-report>div{overflow:auto;max-height:340px}
+.branch-report table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+.branch-report thead th{position:sticky;top:0;background:#edf5f6}
+.branch-report th,.branch-report td{padding:8px;border-bottom:1px solid #e3e9ef;white-space:nowrap}
+.branch-report td:last-child{white-space:normal;min-width:175px}
+.branch-report span{display:inline-block;line-height:1.9;white-space:nowrap}
+.branch-report i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.branch-report small{display:block;color:#526775}

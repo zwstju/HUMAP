@@ -1,0 +1,288 @@
+{
+  "pair": [
+    "Pullover",
+    "Coat"
+  ],
+  "before": {
+    "node_id": "A80",
+    "level": 2,
+    "xy": [
+      0.11474433541297913,
+      -6.055967807769775
+    ],
+    "representative_id": "fashion-train-13550",
+    "representative_label": "Pullover",
+    "n": 35,
+    "counts": {
+      "Coat": 16,
+      "Pullover": 19
+    },
+    "shares": {
+      "Coat": 0.45714285714285713,
+      "Pullover": 0.5428571428571428
+    },
+    "member_ids": [
+      "fashion-train-01425",
+      "fashion-train-01854",
+      "fashion-train-02407",
+      "fashion-train-02859",
+      "fashion-train-02930",
+      "fashion-train-05715",
+      "fashion-train-10231",
+      "fashion-train-10523",
+      "fashion-train-10696",
+      "fashion-train-10713",
+      "fashion-train-11868",
+      "fashion-train-11987",
+      "fashion-train-13550",
+      "fashion-train-13821",
+      "fashion-train-15376",
+      "fashion-train-17321",
+      "fashion-train-18874",
+      "fashion-train-19171",
+      "fashion-train-21358",
+      "fashion-train-21628",
+      "fashion-train-23721",
+      "fashion-train-25854",
+      "fashion-train-31301",
+      "fashion-train-34302",
+      "fashion-train-35828",
+      "fashion-train-38026",
+      "fashion-train-38990",
+      "fashion-train-39716",
+      "fashion-train-43223",
+      "fashion-train-46691",
+      "fashion-train-49360",
+      "fashion-train-49667",
+      "fashion-train-51542",
+      "fashion-train-52792",
+      "fashion-train-53874"
+    ]
+  },
+  "after": [
+    {
+      "node_id": "B126",
+      "level": 1,
+      "xy": [
+        9.643386840820312,
+        1.4512094259262085
+      ],
+      "representative_id": "fashion-train-46691",
+      "representative_label": "Pullover",
+      "n": 1,
+      "counts": {
+        "Pullover": 1
+      },
+      "shares": {
+        "Pullover": 1.0
+      },
+      "member_ids": [
+        "fashion-train-46691"
+      ]
+    },
+    {
+      "node_id": "B256",
+      "level": 1,
+      "xy": [
+        9.564886093139648,
+        1.3776445388793945
+      ],
+      "representative_id": "fashion-train-39716",
+      "representative_label": "Pullover",
+      "n": 2,
+      "counts": {
+        "Pullover": 2
+      },
+      "shares": {
+        "Pullover": 1.0
+      },
+      "member_ids": [
+        "fashion-train-39716",
+        "fashion-train-51542"
+      ]
+    },
+    {
+      "node_id": "B283",
+      "level": 1,
+      "xy": [
+        9.686835289001465,
+        1.5051488876342773
+      ],
+      "representative_id": "fashion-train-13550",
+      "representative_label": "Pullover",
+      "n": 14,
+      "counts": {
+        "Coat": 7,
+        "Pullover": 7
+      },
+      "shares": {
+        "Coat": 0.5,
+        "Pullover": 0.5
+      },
+      "member_ids": [
+        "fashion-train-01425",
+        "fashion-train-05715",
+        "fashion-train-10696",
+        "fashion-train-10713",
+        "fashion-train-11987",
+        "fashion-train-13550",
+        "fashion-train-13821",
+        "fashion-train-17321",
+        "fashion-train-34302",
+        "fashion-train-38026",
+        "fashion-train-38990",
+        "fashion-train-49360",
+        "fashion-train-52792",
+        "fashion-train-53874"
+      ]
+    },
+    {
+      "node_id": "B335",
+      "level": 1,
+      "xy": [
+        9.601945877075195,
+        1.4659433364868164
+      ],
+      "representative_id": "fashion-train-23721",
+      "representative_label": "Coat",
+      "n": 2,
+      "counts": {
+        "Coat": 2
+      },
+      "shares": {
+        "Coat": 1.0
+      },
+      "member_ids": [
+        "fashion-train-10231",
+        "fashion-train-23721"
+      ]
+    },
+    {
+      "node_id": "B415",
+      "level": 1,
+      "xy": [
+        9.423236846923828,
+        1.6827561855316162
+      ],
+      "representative_id": "fashion-train-21358",
+      "representative_label": "Pullover",
+      "n": 3,
+      "counts": {
+        "Coat": 1,
+        "Pullover": 2
+      },
+      "shares": {
+        "Coat": 0.3333333333333333,
+        "Pullover": 0.6666666666666666
+      },
+      "member_ids": [
+        "fashion-train-21358",
+        "fashion-train-25854",
+        "fashion-train-31301"
+      ]
+    },
+    {
+      "node_id": "B591",
+      "level": 1,
+      "xy": [
+        9.67136001586914,
+        1.5172561407089233
+      ],
+      "representative_id": "fashion-train-15376",
+      "representative_label": "Coat",
+      "n": 4,
+      "counts": {
+        "Coat": 3,
+        "Pullover": 1
+      },
+      "shares": {
+        "Coat": 0.75,
+        "Pullover": 0.25
+      },
+      "member_ids": [
+        "fashion-train-02859",
+        "fashion-train-10523",
+        "fashion-train-15376",
+        "fashion-train-43223"
+      ]
+    },
+    {
+      "node_id": "B822",
+      "level": 1,
+      "xy": [
+        9.53192138671875,
+        1.7070521116256714
+      ],
+      "representative_id": "fashion-train-18874",
+      "representative_label": "Pullover",
+      "n": 6,
+      "counts": {
+        "Coat": 1,
+        "Pullover": 5
+      },
+      "shares": {
+        "Coat": 0.16666666666666666,
+        "Pullover": 0.8333333333333334
+      },
+      "member_ids": [
+        "fashion-train-01854",
+        "fashion-train-02407",
+        "fashion-train-11868",
+        "fashion-train-18874",
+        "fashion-train-21628",
+        "fashion-train-35828"
+      ]
+    },
+    {
+      "node_id": "B875",
+      "level": 1,
+      "xy": [
+        9.750310897827148,
+        1.2554641962051392
+      ],
+      "representative_id": "fashion-train-02930",
+      "representative_label": "Coat",
+      "n": 3,
+      "counts": {
+        "Coat": 2,
+        "Pullover": 1
+      },
+      "shares": {
+        "Coat": 0.6666666666666666,
+        "Pullover": 0.3333333333333333
+      },
+      "member_ids": [
+        "fashion-train-02930",
+        "fashion-train-19171",
+        "fashion-train-49667"
+      ]
+    }
+  ],
+  "representative_counts": {
+    "Pullover": 5,
+    "Coat": 3
+  },
+  "missing_representatives": [],
+  "mixed_nodes": [
+    "B283",
+    "B415",
+    "B591",
+    "B822",
+    "B875"
+  ],
+  "mixed_members": 30,
+  "pure_nodes": {
+    "Pullover": [
+      "B126",
+      "B256"
+    ],
+    "Coat": [
+      "B335"
+    ]
+  },
+  "max_within": {
+    "Pullover": 0.10758327004062379,
+    "Coat": null
+  },
+  "min_between": 0.043982287304460535
+}

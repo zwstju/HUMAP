@@ -1,0 +1,16 @@
+{
+  "dataset": "fashion",
+  "url": "https://keras.io/api/datasets/fashion_mnist/",
+  "n": 1000,
+  "dims": 784,
+  "split": "train",
+  "sample_seed": 42,
+  "per_class": 100,
+  "version": "3.16.0",
+  "basis": "pixels / 255",
+  "source_shape": [
+    60000,
+    28,
+    28
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "input": "data/pilot/fashion/input.npz",
+  "n": 1000,
+  "dims": 784,
+  "seed": 42,
+  "umap": {
+    "n_components": 2,
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "euclidean",
+    "n_jobs": 1,
+    "compatibility_layout": true,
+    "random_state": 42,
+    "transform_seed": 42,
+    "library": "umap-learn"
+  },
+  "tsne": {
+    "n_components": 2,
+    "perplexity": 30.0,
+    "metric": "euclidean",
+    "init": "pca",
+    "learning_rate": "auto",
+    "max_iter": 1000,
+    "random_state": 42,
+    "library": "scikit-learn"
+  },
+  "selected": [
+    "umap",
+    "tsne"
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "umap-learn": "0.6.1",
+    "scikit-learn": "1.10.0"
+  },
+  "created_utc": "2026-12-30T05:51:27Z"
+}

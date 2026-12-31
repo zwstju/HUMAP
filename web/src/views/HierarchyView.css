@@ -1,0 +1,51 @@
+.hv {
+  --hv-ink: #15334a;
+  --hv-teal: #006e66;
+  --hv-soft: #e0f2ef;
+  --hv-line: #d7e3e6;
+  box-sizing: border-box;
+  min-width: 235px;
+  background: white;
+  color: var(--hv-ink);
+  text-align: left;
+  font: 14px/1.45 "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.hv button {
+  padding: 4px;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.hv button:focus-visible { outline: 2px solid #1769ba; outline-offset: -2px }
+.hv button:hover:not(:disabled), .hv .hv-leaf[aria-pressed=true] { background: var(--hv-soft); color: var(--hv-teal) }
+.hv button:disabled { opacity: .5; cursor: default }
+.hv header, .hv-count { display:flex; align-items:center; justify-content:space-between; gap: 6px }
+.hv header { padding: 14px 15px 6px; font-size: 17px }
+.hv header button { font-size: 14px; color: var(--hv-teal); border:1px solid var(--hv-line); padding:4px 9px; border-radius:5px }
+.hv nav { padding: 0 11px 10px; font-weight:600; color:var(--hv-teal) }
+.hv-count { background: #eff7f7; padding: 10px 15px; font-size: 13px }
+.hv-count b { font-size: 19px; color:var(--hv-teal) }
+.hv-parts { padding: 10px 16px; border-bottom:1px solid var(--hv-line); max-height:230px; overflow:auto }
+.hv-parts div { display:flex; align-items:center; gap:7px; line-height:22px; font-size:13px }
+.hv-parts i, .hv-leaf i { display:inline-block; width:9px; height:9px; border-radius:50%; flex:none }
+.hv-parts b { margin-left:auto }
+.hv-parts span { color:#476479; width:49px; text-align:right }
+.hv p { margin:12px 16px 6px; font-size:12px; color:#516878 }
+.hv ul { margin:0; padding:0; list-style:none }
+.hv .hv-tree { max-height: max(320px, 44vh); overflow:auto; padding: 2px 10px 12px; scrollbar-width:thin }
+.hv ul ul { border-left:1px solid #adcbce; margin-left:14px; padding-left:6px }
+.hv-row { display:flex; border-radius:6px; border-bottom:1px solid #eef2f5 }
+.hv-row[data-path=true] { color:var(--hv-teal) }
+.hv-row[data-preview=true] { background:#f0f6f7 }
+.hv-row[data-current=true] { background:var(--hv-soft); box-shadow:inset 3px 0 var(--hv-teal) }
+.hv .hv-expand { flex:0 0 29px; display:grid; place-items:center }
+.hv-expand[aria-expanded=true] svg { transform:rotate(90deg) }
+.hv .hv-drill { flex:1; display:grid; grid-template-columns:1fr auto auto; text-align:left;
+  padding:9px 8px 10px 3px; gap:6px 12px; align-items:center; min-width:123px }
+.hv-drill small { color:var(--hv-teal); font-weight:600 }
+.hv-stack { display:flex; grid-column:1/-1; height:6px; border-radius:2px; overflow:hidden }
+.hv .hv-leaf { text-align:left; font-size:12px; width:100%; overflow-wrap:anywhere; padding:7px 6px }
+.hv-leaf i { margin-right:6px }

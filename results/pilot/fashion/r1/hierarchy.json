@@ -1,0 +1,5122 @@
+[
+ {
+  "level": 1,
+  "node_id": "B0",
+  "child_ids": [
+   "fashion-train-45833"
+  ],
+  "member_ids": [
+   "fashion-train-45833"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B1",
+  "child_ids": [
+   "fashion-train-16870",
+   "fashion-train-22458"
+  ],
+  "member_ids": [
+   "fashion-train-16870",
+   "fashion-train-22458"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B2",
+  "child_ids": [
+   "fashion-train-13881"
+  ],
+  "member_ids": [
+   "fashion-train-13881"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B3",
+  "child_ids": [
+   "fashion-train-35190"
+  ],
+  "member_ids": [
+   "fashion-train-35190"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B4",
+  "child_ids": [
+   "fashion-train-27995"
+  ],
+  "member_ids": [
+   "fashion-train-27995"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B5",
+  "child_ids": [
+   "fashion-train-01820",
+   "fashion-train-02327",
+   "fashion-train-07643",
+   "fashion-train-12026",
+   "fashion-train-13493",
+   "fashion-train-14691",
+   "fashion-train-15112",
+   "fashion-train-18550",
+   "fashion-train-18658",
+   "fashion-train-20236",
+   "fashion-train-21292",
+   "fashion-train-26332",
+   "fashion-train-27709",
+   "fashion-train-28317",
+   "fashion-train-30682",
+   "fashion-train-30837",
+   "fashion-train-31799",
+   "fashion-train-36824",
+   "fashion-train-37668",
+   "fashion-train-41908",
+   "fashion-train-55369",
+   "fashion-train-55827",
+   "fashion-train-56746"
+  ],
+  "member_ids": [
+   "fashion-train-01820",
+   "fashion-train-02327",
+   "fashion-train-07643",
+   "fashion-train-12026",
+   "fashion-train-13493",
+   "fashion-train-14691",
+   "fashion-train-15112",
+   "fashion-train-18550",
+   "fashion-train-18658",
+   "fashion-train-20236",
+   "fashion-train-21292",
+   "fashion-train-26332",
+   "fashion-train-27709",
+   "fashion-train-28317",
+   "fashion-train-30682",
+   "fashion-train-30837",
+   "fashion-train-31799",
+   "fashion-train-36824",
+   "fashion-train-37668",
+   "fashion-train-41908",
+   "fashion-train-55369",
+   "fashion-train-55827",
+   "fashion-train-56746"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B6",
+  "child_ids": [
+   "fashion-train-45470"
+  ],
+  "member_ids": [
+   "fashion-train-45470"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B7",
+  "child_ids": [
+   "fashion-train-00848",
+   "fashion-train-51084"
+  ],
+  "member_ids": [
+   "fashion-train-00848",
+   "fashion-train-51084"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B8",
+  "child_ids": [
+   "fashion-train-07213",
+   "fashion-train-33430",
+   "fashion-train-46811",
+   "fashion-train-57038"
+  ],
+  "member_ids": [
+   "fashion-train-07213",
+   "fashion-train-33430",
+   "fashion-train-46811",
+   "fashion-train-57038"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B9",
+  "child_ids": [
+   "fashion-train-04225",
+   "fashion-train-09626",
+   "fashion-train-13028",
+   "fashion-train-40552"
+  ],
+  "member_ids": [
+   "fashion-train-04225",
+   "fashion-train-09626",
+   "fashion-train-13028",
+   "fashion-train-40552"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B10",
+  "child_ids": [
+   "fashion-train-09731",
+   "fashion-train-30458",
+   "fashion-train-54548"
+  ],
+  "member_ids": [
+   "fashion-train-09731",
+   "fashion-train-30458",
+   "fashion-train-54548"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B11",
+  "child_ids": [
+   "fashion-train-11872",
+   "fashion-train-21402",
+   "fashion-train-42225"
+  ],
+  "member_ids": [
+   "fashion-train-11872",
+   "fashion-train-21402",
+   "fashion-train-42225"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B12",
+  "child_ids": [
+   "fashion-train-09427",
+   "fashion-train-09471",
+   "fashion-train-10710",
+   "fashion-train-22890",
+   "fashion-train-23718",
+   "fashion-train-28658",
+   "fashion-train-44598",
+   "fashion-train-58188",
+   "fashion-train-58938"
+  ],
+  "member_ids": [
+   "fashion-train-09427",
+   "fashion-train-09471",
+   "fashion-train-10710",
+   "fashion-train-22890",
+   "fashion-train-23718",
+   "fashion-train-28658",
+   "fashion-train-44598",
+   "fashion-train-58188",
+   "fashion-train-58938"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B13",
+  "child_ids": [
+   "fashion-train-04302",
+   "fashion-train-38838"
+  ],
+  "member_ids": [
+   "fashion-train-04302",
+   "fashion-train-38838"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B14",
+  "child_ids": [
+   "fashion-train-00636",
+   "fashion-train-05693",
+   "fashion-train-40633"
+  ],
+  "member_ids": [
+   "fashion-train-00636",
+   "fashion-train-05693",
+   "fashion-train-40633"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B15",
+  "child_ids": [
+   "fashion-train-11022",
+   "fashion-train-26913"
+  ],
+  "member_ids": [
+   "fashion-train-11022",
+   "fashion-train-26913"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B16",
+  "child_ids": [
+   "fashion-train-22392",
+   "fashion-train-28732",
+   "fashion-train-58389"
+  ],
+  "member_ids": [
+   "fashion-train-22392",
+   "fashion-train-28732",
+   "fashion-train-58389"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B17",
+  "child_ids": [
+   "fashion-train-10508",
+   "fashion-train-34330"
+  ],
+  "member_ids": [
+   "fashion-train-10508",
+   "fashion-train-34330"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B18",
+  "child_ids": [
+   "fashion-train-07391"
+  ],
+  "member_ids": [
+   "fashion-train-07391"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B19",
+  "child_ids": [
+   "fashion-train-09737",
+   "fashion-train-50913",
+   "fashion-train-57170"
+  ],
+  "member_ids": [
+   "fashion-train-09737",
+   "fashion-train-50913",
+   "fashion-train-57170"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B20",
+  "child_ids": [
+   "fashion-train-56384"
+  ],
+  "member_ids": [
+   "fashion-train-56384"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B21",
+  "child_ids": [
+   "fashion-train-41802",
+   "fashion-train-59412"
+  ],
+  "member_ids": [
+   "fashion-train-41802",
+   "fashion-train-59412"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B22",
+  "child_ids": [
+   "fashion-train-02469"
+  ],
+  "member_ids": [
+   "fashion-train-02469"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B23",
+  "child_ids": [
+   "fashion-train-53019"
+  ],
+  "member_ids": [
+   "fashion-train-53019"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B24",
+  "child_ids": [
+   "fashion-train-34671",
+   "fashion-train-50306",
+   "fashion-train-55298"
+  ],
+  "member_ids": [
+   "fashion-train-34671",
+   "fashion-train-50306",
+   "fashion-train-55298"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B25",
+  "child_ids": [
+   "fashion-train-11401"
+  ],
+  "member_ids": [
+   "fashion-train-11401"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B26",
+  "child_ids": [
+   "fashion-train-51101",
+   "fashion-train-56229"
+  ],
+  "member_ids": [
+   "fashion-train-51101",
+   "fashion-train-56229"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B27",
+  "child_ids": [
+   "fashion-train-39535"
+  ],
+  "member_ids": [
+   "fashion-train-39535"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B28",
+  "child_ids": [
+   "fashion-train-49185"
+  ],
+  "member_ids": [
+   "fashion-train-49185"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B29",
+  "child_ids": [
+   "fashion-train-11527",
+   "fashion-train-40220",
+   "fashion-train-56610"
+  ],
+  "member_ids": [
+   "fashion-train-11527",
+   "fashion-train-40220",
+   "fashion-train-56610"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B30",
+  "child_ids": [
+   "fashion-train-15355",
+   "fashion-train-28921"
+  ],
+  "member_ids": [
+   "fashion-train-15355",
+   "fashion-train-28921"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B31",
+  "child_ids": [
+   "fashion-train-01751",
+   "fashion-train-10311",
+   "fashion-train-16632",
+   "fashion-train-51578"
+  ],
+  "member_ids": [
+   "fashion-train-01751",
+   "fashion-train-10311",
+   "fashion-train-16632",
+   "fashion-train-51578"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B32",
+  "child_ids": [
+   "fashion-train-06718",
+   "fashion-train-17435",
+   "fashion-train-22585",
+   "fashion-train-28219",
+   "fashion-train-29423"
+  ],
+  "member_ids": [
+   "fashion-train-06718",
+   "fashion-train-17435",
+   "fashion-train-22585",
+   "fashion-train-28219",
+   "fashion-train-29423"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B33",
+  "child_ids": [
+   "fashion-train-46703"
+  ],
+  "member_ids": [
+   "fashion-train-46703"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B34",
+  "child_ids": [
+   "fashion-train-35618"
+  ],
+  "member_ids": [
+   "fashion-train-35618"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B35",
+  "child_ids": [
+   "fashion-train-44726"
+  ],
+  "member_ids": [
+   "fashion-train-44726"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B36",
+  "child_ids": [
+   "fashion-train-03028",
+   "fashion-train-06943",
+   "fashion-train-37690"
+  ],
+  "member_ids": [
+   "fashion-train-03028",
+   "fashion-train-06943",
+   "fashion-train-37690"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B37",
+  "child_ids": [
+   "fashion-train-01517",
+   "fashion-train-07990"
+  ],
+  "member_ids": [
+   "fashion-train-01517",
+   "fashion-train-07990"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B38",
+  "child_ids": [
+   "fashion-train-02974"
+  ],
+  "member_ids": [
+   "fashion-train-02974"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B39",
+  "child_ids": [
+   "fashion-train-11276",
+   "fashion-train-29296"
+  ],
+  "member_ids": [
+   "fashion-train-11276",
+   "fashion-train-29296"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B40",
+  "child_ids": [
+   "fashion-train-14606",
+   "fashion-train-24699",
+   "fashion-train-28169",
+   "fashion-train-35630",
+   "fashion-train-38883",
+   "fashion-train-38978",
+   "fashion-train-39169",
+   "fashion-train-44630",
+   "fashion-train-50604",
+   "fashion-train-52020",
+   "fashion-train-52903",
+   "fashion-train-56079"
+  ],
+  "member_ids": [
+   "fashion-train-14606",
+   "fashion-train-24699",
+   "fashion-train-28169",
+   "fashion-train-35630",
+   "fashion-train-38883",
+   "fashion-train-38978",
+   "fashion-train-39169",
+   "fashion-train-44630",
+   "fashion-train-50604",
+   "fashion-train-52020",
+   "fashion-train-52903",
+   "fashion-train-56079"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B41",
+  "child_ids": [
+   "fashion-train-22180",
+   "fashion-train-27536",
+   "fashion-train-31730",
+   "fashion-train-54353"
+  ],
+  "member_ids": [
+   "fashion-train-22180",
+   "fashion-train-27536",
+   "fashion-train-31730",
+   "fashion-train-54353"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B42",
+  "child_ids": [
+   "fashion-train-13848",
+   "fashion-train-58584"
+  ],
+  "member_ids": [
+   "fashion-train-13848",
+   "fashion-train-58584"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B43",
+  "child_ids": [
+   "fashion-train-06729"
+  ],
+  "member_ids": [
+   "fashion-train-06729"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B44",
+  "child_ids": [
+   "fashion-train-27001"
+  ],
+  "member_ids": [
+   "fashion-train-27001"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B45",
+  "child_ids": [
+   "fashion-train-14603",
+   "fashion-train-44164"
+  ],
+  "member_ids": [
+   "fashion-train-14603",
+   "fashion-train-44164"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B46",
+  "child_ids": [
+   "fashion-train-30735"
+  ],
+  "member_ids": [
+   "fashion-train-30735"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B47",
+  "child_ids": [
+   "fashion-train-15123",
+   "fashion-train-38026"
+  ],
+  "member_ids": [
+   "fashion-train-15123",
+   "fashion-train-38026"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B48",
+  "child_ids": [
+   "fashion-train-11936"
+  ],
+  "member_ids": [
+   "fashion-train-11936"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B49",
+  "child_ids": [
+   "fashion-train-51502",
+   "fashion-train-55444"
+  ],
+  "member_ids": [
+   "fashion-train-51502",
+   "fashion-train-55444"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B50",
+  "child_ids": [
+   "fashion-train-08333",
+   "fashion-train-08544",
+   "fashion-train-29482",
+   "fashion-train-32339",
+   "fashion-train-35150",
+   "fashion-train-38521",
+   "fashion-train-38553",
+   "fashion-train-39979",
+   "fashion-train-49804",
+   "fashion-train-53254",
+   "fashion-train-56834"
+  ],
+  "member_ids": [
+   "fashion-train-08333",
+   "fashion-train-08544",
+   "fashion-train-29482",
+   "fashion-train-32339",
+   "fashion-train-35150",
+   "fashion-train-38521",
+   "fashion-train-38553",
+   "fashion-train-39979",
+   "fashion-train-49804",
+   "fashion-train-53254",
+   "fashion-train-56834"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B51",
+  "child_ids": [
+   "fashion-train-05177"
+  ],
+  "member_ids": [
+   "fashion-train-05177"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B52",
+  "child_ids": [
+   "fashion-train-22804"
+  ],
+  "member_ids": [
+   "fashion-train-22804"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B53",
+  "child_ids": [
+   "fashion-train-00524",
+   "fashion-train-33076"
+  ],
+  "member_ids": [
+   "fashion-train-00524",
+   "fashion-train-33076"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B54",
+  "child_ids": [
+   "fashion-train-19077"
+  ],
+  "member_ids": [
+   "fashion-train-19077"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B55",
+  "child_ids": [
+   "fashion-train-02530",
+   "fashion-train-08920",
+   "fashion-train-12733",
+   "fashion-train-12949",
+   "fashion-train-19186",
+   "fashion-train-45860",
+   "fashion-train-51818"
+  ],
+  "member_ids": [
+   "fashion-train-02530",
+   "fashion-train-08920",
+   "fashion-train-12733",
+   "fashion-train-12949",
+   "fashion-train-19186",
+   "fashion-train-45860",
+   "fashion-train-51818"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B56",
+  "child_ids": [
+   "fashion-train-15364",
+   "fashion-train-29200",
+   "fashion-train-41421",
+   "fashion-train-42708",
+   "fashion-train-44437"
+  ],
+  "member_ids": [
+   "fashion-train-15364",
+   "fashion-train-29200",
+   "fashion-train-41421",
+   "fashion-train-42708",
+   "fashion-train-44437"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B57",
+  "child_ids": [
+   "fashion-train-00218",
+   "fashion-train-00422",
+   "fashion-train-01233",
+   "fashion-train-01718",
+   "fashion-train-02335",
+   "fashion-train-03231",
+   "fashion-train-03951",
+   "fashion-train-05556",
+   "fashion-train-07974",
+   "fashion-train-09149",
+   "fashion-train-11167",
+   "fashion-train-15507",
+   "fashion-train-15987",
+   "fashion-train-18000",
+   "fashion-train-18075",
+   "fashion-train-18179",
+   "fashion-train-22627",
+   "fashion-train-22750",
+   "fashion-train-24457",
+   "fashion-train-25253",
+   "fashion-train-30178",
+   "fashion-train-33011",
+   "fashion-train-33509",
+   "fashion-train-37516",
+   "fashion-train-37697",
+   "fashion-train-40347",
+   "fashion-train-42464",
+   "fashion-train-44693",
+   "fashion-train-45128",
+   "fashion-train-49902",
+   "fashion-train-56192"
+  ],
+  "member_ids": [
+   "fashion-train-00218",
+   "fashion-train-00422",
+   "fashion-train-01233",
+   "fashion-train-01718",
+   "fashion-train-02335",
+   "fashion-train-03231",
+   "fashion-train-03951",
+   "fashion-train-05556",
+   "fashion-train-07974",
+   "fashion-train-09149",
+   "fashion-train-11167",
+   "fashion-train-15507",
+   "fashion-train-15987",
+   "fashion-train-18000",
+   "fashion-train-18075",
+   "fashion-train-18179",
+   "fashion-train-22627",
+   "fashion-train-22750",
+   "fashion-train-24457",
+   "fashion-train-25253",
+   "fashion-train-30178",
+   "fashion-train-33011",
+   "fashion-train-33509",
+   "fashion-train-37516",
+   "fashion-train-37697",
+   "fashion-train-40347",
+   "fashion-train-42464",
+   "fashion-train-44693",
+   "fashion-train-45128",
+   "fashion-train-49902",
+   "fashion-train-56192"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B58",
+  "child_ids": [
+   "fashion-train-21926"
+  ],
+  "member_ids": [
+   "fashion-train-21926"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B59",
+  "child_ids": [
+   "fashion-train-20527",
+   "fashion-train-20820",
+   "fashion-train-35868",
+   "fashion-train-40314"
+  ],
+  "member_ids": [
+   "fashion-train-20527",
+   "fashion-train-20820",
+   "fashion-train-35868",
+   "fashion-train-40314"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B60",
+  "child_ids": [
+   "fashion-train-08504",
+   "fashion-train-15867",
+   "fashion-train-16642",
+   "fashion-train-20883",
+   "fashion-train-28382",
+   "fashion-train-30246",
+   "fashion-train-44510"
+  ],
+  "member_ids": [
+   "fashion-train-08504",
+   "fashion-train-15867",
+   "fashion-train-16642",
+   "fashion-train-20883",
+   "fashion-train-28382",
+   "fashion-train-30246",
+   "fashion-train-44510"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B61",
+  "child_ids": [
+   "fashion-train-09985",
+   "fashion-train-12172",
+   "fashion-train-14306",
+   "fashion-train-14633",
+   "fashion-train-17086",
+   "fashion-train-55575",
+   "fashion-train-57972",
+   "fashion-train-59425"
+  ],
+  "member_ids": [
+   "fashion-train-09985",
+   "fashion-train-12172",
+   "fashion-train-14306",
+   "fashion-train-14633",
+   "fashion-train-17086",
+   "fashion-train-55575",
+   "fashion-train-57972",
+   "fashion-train-59425"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B62",
+  "child_ids": [
+   "fashion-train-05328",
+   "fashion-train-09861",
+   "fashion-train-13216",
+   "fashion-train-42246",
+   "fashion-train-50838"
+  ],
+  "member_ids": [
+   "fashion-train-05328",
+   "fashion-train-09861",
+   "fashion-train-13216",
+   "fashion-train-42246",
+   "fashion-train-50838"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B63",
+  "child_ids": [
+   "fashion-train-05130",
+   "fashion-train-31631",
+   "fashion-train-42503",
+   "fashion-train-45551"
+  ],
+  "member_ids": [
+   "fashion-train-05130",
+   "fashion-train-31631",
+   "fashion-train-42503",
+   "fashion-train-45551"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B64",
+  "child_ids": [
+   "fashion-train-11113",
+   "fashion-train-50664",
+   "fashion-train-51483"
+  ],
+  "member_ids": [
+   "fashion-train-11113",
+   "fashion-train-50664",
+   "fashion-train-51483"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B65",
+  "child_ids": [
+   "fashion-train-10703",
+   "fashion-train-11472",
+   "fashion-train-33816"
+  ],
+  "member_ids": [
+   "fashion-train-10703",
+   "fashion-train-11472",
+   "fashion-train-33816"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B66",
+  "child_ids": [
+   "fashion-train-15097",
+   "fashion-train-21278",
+   "fashion-train-22499",
+   "fashion-train-35021",
+   "fashion-train-36826"
+  ],
+  "member_ids": [
+   "fashion-train-15097",
+   "fashion-train-21278",
+   "fashion-train-22499",
+   "fashion-train-35021",
+   "fashion-train-36826"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B67",
+  "child_ids": [
+   "fashion-train-21970",
+   "fashion-train-38183",
+   "fashion-train-38812"
+  ],
+  "member_ids": [
+   "fashion-train-21970",
+   "fashion-train-38183",
+   "fashion-train-38812"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B68",
+  "child_ids": [
+   "fashion-train-16912"
+  ],
+  "member_ids": [
+   "fashion-train-16912"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B69",
+  "child_ids": [
+   "fashion-train-03758",
+   "fashion-train-06553",
+   "fashion-train-13043",
+   "fashion-train-17899",
+   "fashion-train-21342",
+   "fashion-train-25461",
+   "fashion-train-34163",
+   "fashion-train-42639",
+   "fashion-train-45637",
+   "fashion-train-45972"
+  ],
+  "member_ids": [
+   "fashion-train-03758",
+   "fashion-train-06553",
+   "fashion-train-13043",
+   "fashion-train-17899",
+   "fashion-train-21342",
+   "fashion-train-25461",
+   "fashion-train-34163",
+   "fashion-train-42639",
+   "fashion-train-45637",
+   "fashion-train-45972"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B70",
+  "child_ids": [
+   "fashion-train-27870",
+   "fashion-train-34013"
+  ],
+  "member_ids": [
+   "fashion-train-27870",
+   "fashion-train-34013"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B71",
+  "child_ids": [
+   "fashion-train-06444",
+   "fashion-train-06710",
+   "fashion-train-11331",
+   "fashion-train-12663",
+   "fashion-train-15957",
+   "fashion-train-16338",
+   "fashion-train-20551",
+   "fashion-train-28573",
+   "fashion-train-35529",
+   "fashion-train-37477",
+   "fashion-train-43305",
+   "fashion-train-46769",
+   "fashion-train-55319"
+  ],
+  "member_ids": [
+   "fashion-train-06444",
+   "fashion-train-06710",
+   "fashion-train-11331",
+   "fashion-train-12663",
+   "fashion-train-15957",
+   "fashion-train-16338",
+   "fashion-train-20551",
+   "fashion-train-28573",
+   "fashion-train-35529",
+   "fashion-train-37477",
+   "fashion-train-43305",
+   "fashion-train-46769",
+   "fashion-train-55319"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B72",
+  "child_ids": [
+   "fashion-train-15026",
+   "fashion-train-38149"
+  ],
+  "member_ids": [
+   "fashion-train-15026",
+   "fashion-train-38149"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B73",
+  "child_ids": [
+   "fashion-train-04923",
+   "fashion-train-11467",
+   "fashion-train-27526",
+   "fashion-train-40630",
+   "fashion-train-40917"
+  ],
+  "member_ids": [
+   "fashion-train-04923",
+   "fashion-train-11467",
+   "fashion-train-27526",
+   "fashion-train-40630",
+   "fashion-train-40917"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B74",
+  "child_ids": [
+   "fashion-train-38301",
+   "fashion-train-53024"
+  ],
+  "member_ids": [
+   "fashion-train-38301",
+   "fashion-train-53024"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B75",
+  "child_ids": [
+   "fashion-train-00417",
+   "fashion-train-30027",
+   "fashion-train-40646",
+   "fashion-train-41563",
+   "fashion-train-56495",
+   "fashion-train-58518",
+   "fashion-train-59229"
+  ],
+  "member_ids": [
+   "fashion-train-00417",
+   "fashion-train-30027",
+   "fashion-train-40646",
+   "fashion-train-41563",
+   "fashion-train-56495",
+   "fashion-train-58518",
+   "fashion-train-59229"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B76",
+  "child_ids": [
+   "fashion-train-15583"
+  ],
+  "member_ids": [
+   "fashion-train-15583"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B77",
+  "child_ids": [
+   "fashion-train-03384",
+   "fashion-train-34341",
+   "fashion-train-39155",
+   "fashion-train-40972",
+   "fashion-train-53458",
+   "fashion-train-56017"
+  ],
+  "member_ids": [
+   "fashion-train-03384",
+   "fashion-train-34341",
+   "fashion-train-39155",
+   "fashion-train-40972",
+   "fashion-train-53458",
+   "fashion-train-56017"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B78",
+  "child_ids": [
+   "fashion-train-39502",
+   "fashion-train-41749",
+   "fashion-train-49831"
+  ],
+  "member_ids": [
+   "fashion-train-39502",
+   "fashion-train-41749",
+   "fashion-train-49831"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B79",
+  "child_ids": [
+   "fashion-train-03886",
+   "fashion-train-06587",
+   "fashion-train-11466",
+   "fashion-train-15235",
+   "fashion-train-26328",
+   "fashion-train-26877",
+   "fashion-train-28454",
+   "fashion-train-28476",
+   "fashion-train-30248",
+   "fashion-train-32522",
+   "fashion-train-36790",
+   "fashion-train-36861",
+   "fashion-train-36945",
+   "fashion-train-38178",
+   "fashion-train-42386",
+   "fashion-train-45160",
+   "fashion-train-45513",
+   "fashion-train-45519",
+   "fashion-train-45566",
+   "fashion-train-46132",
+   "fashion-train-46713",
+   "fashion-train-46802",
+   "fashion-train-54469",
+   "fashion-train-59244"
+  ],
+  "member_ids": [
+   "fashion-train-03886",
+   "fashion-train-06587",
+   "fashion-train-11466",
+   "fashion-train-15235",
+   "fashion-train-26328",
+   "fashion-train-26877",
+   "fashion-train-28454",
+   "fashion-train-28476",
+   "fashion-train-30248",
+   "fashion-train-32522",
+   "fashion-train-36790",
+   "fashion-train-36861",
+   "fashion-train-36945",
+   "fashion-train-38178",
+   "fashion-train-42386",
+   "fashion-train-45160",
+   "fashion-train-45513",
+   "fashion-train-45519",
+   "fashion-train-45566",
+   "fashion-train-46132",
+   "fashion-train-46713",
+   "fashion-train-46802",
+   "fashion-train-54469",
+   "fashion-train-59244"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B80",
+  "child_ids": [
+   "fashion-train-06880",
+   "fashion-train-09472",
+   "fashion-train-13588",
+   "fashion-train-14639",
+   "fashion-train-16465",
+   "fashion-train-17007",
+   "fashion-train-17235",
+   "fashion-train-21812",
+   "fashion-train-43588",
+   "fashion-train-45540",
+   "fashion-train-50489",
+   "fashion-train-50717",
+   "fashion-train-57137",
+   "fashion-train-59952"
+  ],
+  "member_ids": [
+   "fashion-train-06880",
+   "fashion-train-09472",
+   "fashion-train-13588",
+   "fashion-train-14639",
+   "fashion-train-16465",
+   "fashion-train-17007",
+   "fashion-train-17235",
+   "fashion-train-21812",
+   "fashion-train-43588",
+   "fashion-train-45540",
+   "fashion-train-50489",
+   "fashion-train-50717",
+   "fashion-train-57137",
+   "fashion-train-59952"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B81",
+  "child_ids": [
+   "fashion-train-11020",
+   "fashion-train-58433"
+  ],
+  "member_ids": [
+   "fashion-train-11020",
+   "fashion-train-58433"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B82",
+  "child_ids": [
+   "fashion-train-19706",
+   "fashion-train-20996",
+   "fashion-train-45775"
+  ],
+  "member_ids": [
+   "fashion-train-19706",
+   "fashion-train-20996",
+   "fashion-train-45775"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B83",
+  "child_ids": [
+   "fashion-train-01677",
+   "fashion-train-23994"
+  ],
+  "member_ids": [
+   "fashion-train-01677",
+   "fashion-train-23994"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B84",
+  "child_ids": [
+   "fashion-train-22183",
+   "fashion-train-50447",
+   "fashion-train-57843"
+  ],
+  "member_ids": [
+   "fashion-train-22183",
+   "fashion-train-50447",
+   "fashion-train-57843"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B85",
+  "child_ids": [
+   "fashion-train-10591",
+   "fashion-train-12694",
+   "fashion-train-25514",
+   "fashion-train-48247",
+   "fashion-train-57322"
+  ],
+  "member_ids": [
+   "fashion-train-10591",
+   "fashion-train-12694",
+   "fashion-train-25514",
+   "fashion-train-48247",
+   "fashion-train-57322"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B86",
+  "child_ids": [
+   "fashion-train-34290",
+   "fashion-train-38961",
+   "fashion-train-41253",
+   "fashion-train-53670",
+   "fashion-train-53891",
+   "fashion-train-54824"
+  ],
+  "member_ids": [
+   "fashion-train-34290",
+   "fashion-train-38961",
+   "fashion-train-41253",
+   "fashion-train-53670",
+   "fashion-train-53891",
+   "fashion-train-54824"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B87",
+  "child_ids": [
+   "fashion-train-07786",
+   "fashion-train-42549",
+   "fashion-train-48744"
+  ],
+  "member_ids": [
+   "fashion-train-07786",
+   "fashion-train-42549",
+   "fashion-train-48744"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B88",
+  "child_ids": [
+   "fashion-train-00540",
+   "fashion-train-03891",
+   "fashion-train-54367",
+   "fashion-train-58021"
+  ],
+  "member_ids": [
+   "fashion-train-00540",
+   "fashion-train-03891",
+   "fashion-train-54367",
+   "fashion-train-58021"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B89",
+  "child_ids": [
+   "fashion-train-16781",
+   "fashion-train-40585"
+  ],
+  "member_ids": [
+   "fashion-train-16781",
+   "fashion-train-40585"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B90",
+  "child_ids": [
+   "fashion-train-36953",
+   "fashion-train-38933",
+   "fashion-train-41188"
+  ],
+  "member_ids": [
+   "fashion-train-36953",
+   "fashion-train-38933",
+   "fashion-train-41188"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B91",
+  "child_ids": [
+   "fashion-train-17126",
+   "fashion-train-26003",
+   "fashion-train-29057",
+   "fashion-train-33671",
+   "fashion-train-37170",
+   "fashion-train-42391",
+   "fashion-train-44017",
+   "fashion-train-46178",
+   "fashion-train-52419"
+  ],
+  "member_ids": [
+   "fashion-train-17126",
+   "fashion-train-26003",
+   "fashion-train-29057",
+   "fashion-train-33671",
+   "fashion-train-37170",
+   "fashion-train-42391",
+   "fashion-train-44017",
+   "fashion-train-46178",
+   "fashion-train-52419"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B92",
+  "child_ids": [
+   "fashion-train-16599",
+   "fashion-train-17566",
+   "fashion-train-21441",
+   "fashion-train-28333",
+   "fashion-train-30087",
+   "fashion-train-32755",
+   "fashion-train-41510",
+   "fashion-train-43030"
+  ],
+  "member_ids": [
+   "fashion-train-16599",
+   "fashion-train-17566",
+   "fashion-train-21441",
+   "fashion-train-28333",
+   "fashion-train-30087",
+   "fashion-train-32755",
+   "fashion-train-41510",
+   "fashion-train-43030"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B93",
+  "child_ids": [
+   "fashion-train-02754",
+   "fashion-train-10315",
+   "fashion-train-28595",
+   "fashion-train-47894",
+   "fashion-train-59158"
+  ],
+  "member_ids": [
+   "fashion-train-02754",
+   "fashion-train-10315",
+   "fashion-train-28595",
+   "fashion-train-47894",
+   "fashion-train-59158"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B94",
+  "child_ids": [
+   "fashion-train-04976",
+   "fashion-train-13363",
+   "fashion-train-15092",
+   "fashion-train-20388",
+   "fashion-train-28178",
+   "fashion-train-39023",
+   "fashion-train-56514"
+  ],
+  "member_ids": [
+   "fashion-train-04976",
+   "fashion-train-13363",
+   "fashion-train-15092",
+   "fashion-train-20388",
+   "fashion-train-28178",
+   "fashion-train-39023",
+   "fashion-train-56514"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B95",
+  "child_ids": [
+   "fashion-train-31797",
+   "fashion-train-47416"
+  ],
+  "member_ids": [
+   "fashion-train-31797",
+   "fashion-train-47416"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B96",
+  "child_ids": [
+   "fashion-train-05360",
+   "fashion-train-25009",
+   "fashion-train-30243",
+   "fashion-train-32425",
+   "fashion-train-32989",
+   "fashion-train-47983",
+   "fashion-train-49124",
+   "fashion-train-51285"
+  ],
+  "member_ids": [
+   "fashion-train-05360",
+   "fashion-train-25009",
+   "fashion-train-30243",
+   "fashion-train-32425",
+   "fashion-train-32989",
+   "fashion-train-47983",
+   "fashion-train-49124",
+   "fashion-train-51285"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B97",
+  "child_ids": [
+   "fashion-train-16091"
+  ],
+  "member_ids": [
+   "fashion-train-16091"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B98",
+  "child_ids": [
+   "fashion-train-07254",
+   "fashion-train-54827",
+   "fashion-train-54921"
+  ],
+  "member_ids": [
+   "fashion-train-07254",
+   "fashion-train-54827",
+   "fashion-train-54921"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B99",
+  "child_ids": [
+   "fashion-train-22284",
+   "fashion-train-43690",
+   "fashion-train-51870"
+  ],
+  "member_ids": [
+   "fashion-train-22284",
+   "fashion-train-43690",
+   "fashion-train-51870"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B100",
+  "child_ids": [
+   "fashion-train-14922",
+   "fashion-train-20179",
+   "fashion-train-45363",
+   "fashion-train-51113",
+   "fashion-train-56417"
+  ],
+  "member_ids": [
+   "fashion-train-14922",
+   "fashion-train-20179",
+   "fashion-train-45363",
+   "fashion-train-51113",
+   "fashion-train-56417"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B101",
+  "child_ids": [
+   "fashion-train-16652",
+   "fashion-train-59511"
+  ],
+  "member_ids": [
+   "fashion-train-16652",
+   "fashion-train-59511"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B102",
+  "child_ids": [
+   "fashion-train-26195",
+   "fashion-train-55378",
+   "fashion-train-58952"
+  ],
+  "member_ids": [
+   "fashion-train-26195",
+   "fashion-train-55378",
+   "fashion-train-58952"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B103",
+  "child_ids": [
+   "fashion-train-12540",
+   "fashion-train-22329",
+   "fashion-train-24805",
+   "fashion-train-57810",
+   "fashion-train-59205"
+  ],
+  "member_ids": [
+   "fashion-train-12540",
+   "fashion-train-22329",
+   "fashion-train-24805",
+   "fashion-train-57810",
+   "fashion-train-59205"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B104",
+  "child_ids": [
+   "fashion-train-04412",
+   "fashion-train-35834"
+  ],
+  "member_ids": [
+   "fashion-train-04412",
+   "fashion-train-35834"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B105",
+  "child_ids": [
+   "fashion-train-02255",
+   "fashion-train-10296",
+   "fashion-train-22741"
+  ],
+  "member_ids": [
+   "fashion-train-02255",
+   "fashion-train-10296",
+   "fashion-train-22741"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B106",
+  "child_ids": [
+   "fashion-train-18959"
+  ],
+  "member_ids": [
+   "fashion-train-18959"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B107",
+  "child_ids": [
+   "fashion-train-02519",
+   "fashion-train-10231",
+   "fashion-train-14725",
+   "fashion-train-46293"
+  ],
+  "member_ids": [
+   "fashion-train-02519",
+   "fashion-train-10231",
+   "fashion-train-14725",
+   "fashion-train-46293"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B108",
+  "child_ids": [
+   "fashion-train-13134",
+   "fashion-train-19415",
+   "fashion-train-25373"
+  ],
+  "member_ids": [
+   "fashion-train-13134",
+   "fashion-train-19415",
+   "fashion-train-25373"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B109",
+  "child_ids": [
+   "fashion-train-07830",
+   "fashion-train-21669",
+   "fashion-train-31836"
+  ],
+  "member_ids": [
+   "fashion-train-07830",
+   "fashion-train-21669",
+   "fashion-train-31836"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B110",
+  "child_ids": [
+   "fashion-train-28819",
+   "fashion-train-42481"
+  ],
+  "member_ids": [
+   "fashion-train-28819",
+   "fashion-train-42481"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B111",
+  "child_ids": [
+   "fashion-train-01588",
+   "fashion-train-04702",
+   "fashion-train-06480",
+   "fashion-train-24726",
+   "fashion-train-27140",
+   "fashion-train-28774",
+   "fashion-train-31951",
+   "fashion-train-33305",
+   "fashion-train-38990",
+   "fashion-train-45233",
+   "fashion-train-49720"
+  ],
+  "member_ids": [
+   "fashion-train-01588",
+   "fashion-train-04702",
+   "fashion-train-06480",
+   "fashion-train-24726",
+   "fashion-train-27140",
+   "fashion-train-28774",
+   "fashion-train-31951",
+   "fashion-train-33305",
+   "fashion-train-38990",
+   "fashion-train-45233",
+   "fashion-train-49720"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B112",
+  "child_ids": [
+   "fashion-train-03126",
+   "fashion-train-13685",
+   "fashion-train-13769",
+   "fashion-train-22769",
+   "fashion-train-24566",
+   "fashion-train-24760",
+   "fashion-train-29937",
+   "fashion-train-33347",
+   "fashion-train-34227",
+   "fashion-train-34879",
+   "fashion-train-39079",
+   "fashion-train-41065",
+   "fashion-train-56886",
+   "fashion-train-57430"
+  ],
+  "member_ids": [
+   "fashion-train-03126",
+   "fashion-train-13685",
+   "fashion-train-13769",
+   "fashion-train-22769",
+   "fashion-train-24566",
+   "fashion-train-24760",
+   "fashion-train-29937",
+   "fashion-train-33347",
+   "fashion-train-34227",
+   "fashion-train-34879",
+   "fashion-train-39079",
+   "fashion-train-41065",
+   "fashion-train-56886",
+   "fashion-train-57430"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B113",
+  "child_ids": [
+   "fashion-train-19511",
+   "fashion-train-23557",
+   "fashion-train-41973",
+   "fashion-train-57440"
+  ],
+  "member_ids": [
+   "fashion-train-19511",
+   "fashion-train-23557",
+   "fashion-train-41973",
+   "fashion-train-57440"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B114",
+  "child_ids": [
+   "fashion-train-22482",
+   "fashion-train-39847"
+  ],
+  "member_ids": [
+   "fashion-train-22482",
+   "fashion-train-39847"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B115",
+  "child_ids": [
+   "fashion-train-00672",
+   "fashion-train-02983",
+   "fashion-train-08746",
+   "fashion-train-30449",
+   "fashion-train-37185",
+   "fashion-train-40459",
+   "fashion-train-42304",
+   "fashion-train-45196",
+   "fashion-train-49939",
+   "fashion-train-55069",
+   "fashion-train-55472",
+   "fashion-train-55965"
+  ],
+  "member_ids": [
+   "fashion-train-00672",
+   "fashion-train-02983",
+   "fashion-train-08746",
+   "fashion-train-30449",
+   "fashion-train-37185",
+   "fashion-train-40459",
+   "fashion-train-42304",
+   "fashion-train-45196",
+   "fashion-train-49939",
+   "fashion-train-55069",
+   "fashion-train-55472",
+   "fashion-train-55965"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B116",
+  "child_ids": [
+   "fashion-train-02369",
+   "fashion-train-20524",
+   "fashion-train-24479",
+   "fashion-train-34842",
+   "fashion-train-48065",
+   "fashion-train-58608"
+  ],
+  "member_ids": [
+   "fashion-train-02369",
+   "fashion-train-20524",
+   "fashion-train-24479",
+   "fashion-train-34842",
+   "fashion-train-48065",
+   "fashion-train-58608"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B117",
+  "child_ids": [
+   "fashion-train-08913",
+   "fashion-train-16045",
+   "fashion-train-28739",
+   "fashion-train-30993",
+   "fashion-train-33679",
+   "fashion-train-44977",
+   "fashion-train-50586"
+  ],
+  "member_ids": [
+   "fashion-train-08913",
+   "fashion-train-16045",
+   "fashion-train-28739",
+   "fashion-train-30993",
+   "fashion-train-33679",
+   "fashion-train-44977",
+   "fashion-train-50586"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B118",
+  "child_ids": [
+   "fashion-train-08009",
+   "fashion-train-45885"
+  ],
+  "member_ids": [
+   "fashion-train-08009",
+   "fashion-train-45885"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B119",
+  "child_ids": [
+   "fashion-train-34789",
+   "fashion-train-35655",
+   "fashion-train-46537"
+  ],
+  "member_ids": [
+   "fashion-train-34789",
+   "fashion-train-35655",
+   "fashion-train-46537"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B120",
+  "child_ids": [
+   "fashion-train-09645",
+   "fashion-train-15126",
+   "fashion-train-18792",
+   "fashion-train-24612",
+   "fashion-train-35028"
+  ],
+  "member_ids": [
+   "fashion-train-09645",
+   "fashion-train-15126",
+   "fashion-train-18792",
+   "fashion-train-24612",
+   "fashion-train-35028"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B121",
+  "child_ids": [
+   "fashion-train-03002",
+   "fashion-train-06357",
+   "fashion-train-15046",
+   "fashion-train-21628",
+   "fashion-train-31298",
+   "fashion-train-31378",
+   "fashion-train-32418",
+   "fashion-train-37564",
+   "fashion-train-51527",
+   "fashion-train-51874",
+   "fashion-train-53838",
+   "fashion-train-59740"
+  ],
+  "member_ids": [
+   "fashion-train-03002",
+   "fashion-train-06357",
+   "fashion-train-15046",
+   "fashion-train-21628",
+   "fashion-train-31298",
+   "fashion-train-31378",
+   "fashion-train-32418",
+   "fashion-train-37564",
+   "fashion-train-51527",
+   "fashion-train-51874",
+   "fashion-train-53838",
+   "fashion-train-59740"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B122",
+  "child_ids": [
+   "fashion-train-32475",
+   "fashion-train-59761"
+  ],
+  "member_ids": [
+   "fashion-train-32475",
+   "fashion-train-59761"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B123",
+  "child_ids": [
+   "fashion-train-15894",
+   "fashion-train-53395"
+  ],
+  "member_ids": [
+   "fashion-train-15894",
+   "fashion-train-53395"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B124",
+  "child_ids": [
+   "fashion-train-02290",
+   "fashion-train-14191",
+   "fashion-train-16846",
+   "fashion-train-20905",
+   "fashion-train-26227",
+   "fashion-train-27905",
+   "fashion-train-28355",
+   "fashion-train-34123",
+   "fashion-train-41569",
+   "fashion-train-45372",
+   "fashion-train-48713",
+   "fashion-train-49765",
+   "fashion-train-53483",
+   "fashion-train-54942"
+  ],
+  "member_ids": [
+   "fashion-train-02290",
+   "fashion-train-14191",
+   "fashion-train-16846",
+   "fashion-train-20905",
+   "fashion-train-26227",
+   "fashion-train-27905",
+   "fashion-train-28355",
+   "fashion-train-34123",
+   "fashion-train-41569",
+   "fashion-train-45372",
+   "fashion-train-48713",
+   "fashion-train-49765",
+   "fashion-train-53483",
+   "fashion-train-54942"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B125",
+  "child_ids": [
+   "fashion-train-27392",
+   "fashion-train-44503",
+   "fashion-train-52335",
+   "fashion-train-55834"
+  ],
+  "member_ids": [
+   "fashion-train-27392",
+   "fashion-train-44503",
+   "fashion-train-52335",
+   "fashion-train-55834"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B126",
+  "child_ids": [
+   "fashion-train-05157",
+   "fashion-train-27831",
+   "fashion-train-31680",
+   "fashion-train-49044"
+  ],
+  "member_ids": [
+   "fashion-train-05157",
+   "fashion-train-27831",
+   "fashion-train-31680",
+   "fashion-train-49044"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B127",
+  "child_ids": [
+   "fashion-train-05204",
+   "fashion-train-09401"
+  ],
+  "member_ids": [
+   "fashion-train-05204",
+   "fashion-train-09401"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B128",
+  "child_ids": [
+   "fashion-train-07488",
+   "fashion-train-34362",
+   "fashion-train-39497",
+   "fashion-train-53805"
+  ],
+  "member_ids": [
+   "fashion-train-07488",
+   "fashion-train-34362",
+   "fashion-train-39497",
+   "fashion-train-53805"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B129",
+  "child_ids": [
+   "fashion-train-03381",
+   "fashion-train-04385",
+   "fashion-train-08643",
+   "fashion-train-16105",
+   "fashion-train-18331",
+   "fashion-train-22021",
+   "fashion-train-27297",
+   "fashion-train-36506",
+   "fashion-train-44778"
+  ],
+  "member_ids": [
+   "fashion-train-03381",
+   "fashion-train-04385",
+   "fashion-train-08643",
+   "fashion-train-16105",
+   "fashion-train-18331",
+   "fashion-train-22021",
+   "fashion-train-27297",
+   "fashion-train-36506",
+   "fashion-train-44778"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B130",
+  "child_ids": [
+   "fashion-train-20478"
+  ],
+  "member_ids": [
+   "fashion-train-20478"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B131",
+  "child_ids": [
+   "fashion-train-31328",
+   "fashion-train-40129"
+  ],
+  "member_ids": [
+   "fashion-train-31328",
+   "fashion-train-40129"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B132",
+  "child_ids": [
+   "fashion-train-07895",
+   "fashion-train-08583",
+   "fashion-train-09382",
+   "fashion-train-24585",
+   "fashion-train-34785",
+   "fashion-train-37665",
+   "fashion-train-43928",
+   "fashion-train-48265"
+  ],
+  "member_ids": [
+   "fashion-train-07895",
+   "fashion-train-08583",
+   "fashion-train-09382",
+   "fashion-train-24585",
+   "fashion-train-34785",
+   "fashion-train-37665",
+   "fashion-train-43928",
+   "fashion-train-48265"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B133",
+  "child_ids": [
+   "fashion-train-39110",
+   "fashion-train-54960"
+  ],
+  "member_ids": [
+   "fashion-train-39110",
+   "fashion-train-54960"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B134",
+  "child_ids": [
+   "fashion-train-20488",
+   "fashion-train-24564",
+   "fashion-train-48252",
+   "fashion-train-49023",
+   "fashion-train-51546"
+  ],
+  "member_ids": [
+   "fashion-train-20488",
+   "fashion-train-24564",
+   "fashion-train-48252",
+   "fashion-train-49023",
+   "fashion-train-51546"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B135",
+  "child_ids": [
+   "fashion-train-34241",
+   "fashion-train-46318"
+  ],
+  "member_ids": [
+   "fashion-train-34241",
+   "fashion-train-46318"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B136",
+  "child_ids": [
+   "fashion-train-39709"
+  ],
+  "member_ids": [
+   "fashion-train-39709"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B137",
+  "child_ids": [
+   "fashion-train-34496",
+   "fashion-train-37562",
+   "fashion-train-38461",
+   "fashion-train-46351",
+   "fashion-train-46648",
+   "fashion-train-48605",
+   "fashion-train-54474"
+  ],
+  "member_ids": [
+   "fashion-train-34496",
+   "fashion-train-37562",
+   "fashion-train-38461",
+   "fashion-train-46351",
+   "fashion-train-46648",
+   "fashion-train-48605",
+   "fashion-train-54474"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B138",
+  "child_ids": [
+   "fashion-train-07380"
+  ],
+  "member_ids": [
+   "fashion-train-07380"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B139",
+  "child_ids": [
+   "fashion-train-20416",
+   "fashion-train-29594",
+   "fashion-train-33535",
+   "fashion-train-35217",
+   "fashion-train-42032"
+  ],
+  "member_ids": [
+   "fashion-train-20416",
+   "fashion-train-29594",
+   "fashion-train-33535",
+   "fashion-train-35217",
+   "fashion-train-42032"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B140",
+  "child_ids": [
+   "fashion-train-12609",
+   "fashion-train-31735",
+   "fashion-train-56064"
+  ],
+  "member_ids": [
+   "fashion-train-12609",
+   "fashion-train-31735",
+   "fashion-train-56064"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B141",
+  "child_ids": [
+   "fashion-train-20442",
+   "fashion-train-31512",
+   "fashion-train-58533"
+  ],
+  "member_ids": [
+   "fashion-train-20442",
+   "fashion-train-31512",
+   "fashion-train-58533"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B142",
+  "child_ids": [
+   "fashion-train-47580"
+  ],
+  "member_ids": [
+   "fashion-train-47580"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B143",
+  "child_ids": [
+   "fashion-train-20658",
+   "fashion-train-26546",
+   "fashion-train-44613",
+   "fashion-train-46873",
+   "fashion-train-49481"
+  ],
+  "member_ids": [
+   "fashion-train-20658",
+   "fashion-train-26546",
+   "fashion-train-44613",
+   "fashion-train-46873",
+   "fashion-train-49481"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B144",
+  "child_ids": [
+   "fashion-train-50351"
+  ],
+  "member_ids": [
+   "fashion-train-50351"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B145",
+  "child_ids": [
+   "fashion-train-25214",
+   "fashion-train-43454"
+  ],
+  "member_ids": [
+   "fashion-train-25214",
+   "fashion-train-43454"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B146",
+  "child_ids": [
+   "fashion-train-00707",
+   "fashion-train-10069",
+   "fashion-train-11225",
+   "fashion-train-37753",
+   "fashion-train-44242",
+   "fashion-train-46362",
+   "fashion-train-50331",
+   "fashion-train-54690",
+   "fashion-train-56318"
+  ],
+  "member_ids": [
+   "fashion-train-00707",
+   "fashion-train-10069",
+   "fashion-train-11225",
+   "fashion-train-37753",
+   "fashion-train-44242",
+   "fashion-train-46362",
+   "fashion-train-50331",
+   "fashion-train-54690",
+   "fashion-train-56318"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B147",
+  "child_ids": [
+   "fashion-train-15217",
+   "fashion-train-18992",
+   "fashion-train-23779",
+   "fashion-train-57549"
+  ],
+  "member_ids": [
+   "fashion-train-15217",
+   "fashion-train-18992",
+   "fashion-train-23779",
+   "fashion-train-57549"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B148",
+  "child_ids": [
+   "fashion-train-08416",
+   "fashion-train-10741",
+   "fashion-train-24323",
+   "fashion-train-59595"
+  ],
+  "member_ids": [
+   "fashion-train-08416",
+   "fashion-train-10741",
+   "fashion-train-24323",
+   "fashion-train-59595"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B149",
+  "child_ids": [
+   "fashion-train-08133",
+   "fashion-train-42891"
+  ],
+  "member_ids": [
+   "fashion-train-08133",
+   "fashion-train-42891"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B150",
+  "child_ids": [
+   "fashion-train-44694",
+   "fashion-train-52861"
+  ],
+  "member_ids": [
+   "fashion-train-44694",
+   "fashion-train-52861"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B151",
+  "child_ids": [
+   "fashion-train-33199"
+  ],
+  "member_ids": [
+   "fashion-train-33199"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B152",
+  "child_ids": [
+   "fashion-train-07753",
+   "fashion-train-08582",
+   "fashion-train-10580",
+   "fashion-train-11802",
+   "fashion-train-18053",
+   "fashion-train-18412",
+   "fashion-train-20269",
+   "fashion-train-24625",
+   "fashion-train-28086",
+   "fashion-train-28483",
+   "fashion-train-29611",
+   "fashion-train-31242",
+   "fashion-train-37386",
+   "fashion-train-38125",
+   "fashion-train-38224",
+   "fashion-train-42963",
+   "fashion-train-46468",
+   "fashion-train-53211",
+   "fashion-train-55877"
+  ],
+  "member_ids": [
+   "fashion-train-07753",
+   "fashion-train-08582",
+   "fashion-train-10580",
+   "fashion-train-11802",
+   "fashion-train-18053",
+   "fashion-train-18412",
+   "fashion-train-20269",
+   "fashion-train-24625",
+   "fashion-train-28086",
+   "fashion-train-28483",
+   "fashion-train-29611",
+   "fashion-train-31242",
+   "fashion-train-37386",
+   "fashion-train-38125",
+   "fashion-train-38224",
+   "fashion-train-42963",
+   "fashion-train-46468",
+   "fashion-train-53211",
+   "fashion-train-55877"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B153",
+  "child_ids": [
+   "fashion-train-11070",
+   "fashion-train-11540",
+   "fashion-train-18247",
+   "fashion-train-22092",
+   "fashion-train-24877",
+   "fashion-train-30423",
+   "fashion-train-31847",
+   "fashion-train-32629",
+   "fashion-train-35964",
+   "fashion-train-36600",
+   "fashion-train-38926",
+   "fashion-train-39325",
+   "fashion-train-40012",
+   "fashion-train-41728",
+   "fashion-train-42348",
+   "fashion-train-43603",
+   "fashion-train-45307",
+   "fashion-train-46808",
+   "fashion-train-48043",
+   "fashion-train-48241",
+   "fashion-train-49823",
+   "fashion-train-51539",
+   "fashion-train-51773",
+   "fashion-train-55068"
+  ],
+  "member_ids": [
+   "fashion-train-11070",
+   "fashion-train-11540",
+   "fashion-train-18247",
+   "fashion-train-22092",
+   "fashion-train-24877",
+   "fashion-train-30423",
+   "fashion-train-31847",
+   "fashion-train-32629",
+   "fashion-train-35964",
+   "fashion-train-36600",
+   "fashion-train-38926",
+   "fashion-train-39325",
+   "fashion-train-40012",
+   "fashion-train-41728",
+   "fashion-train-42348",
+   "fashion-train-43603",
+   "fashion-train-45307",
+   "fashion-train-46808",
+   "fashion-train-48043",
+   "fashion-train-48241",
+   "fashion-train-49823",
+   "fashion-train-51539",
+   "fashion-train-51773",
+   "fashion-train-55068"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B154",
+  "child_ids": [
+   "fashion-train-14006"
+  ],
+  "member_ids": [
+   "fashion-train-14006"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B155",
+  "child_ids": [
+   "fashion-train-03352",
+   "fashion-train-16838",
+   "fashion-train-28841",
+   "fashion-train-35511"
+  ],
+  "member_ids": [
+   "fashion-train-03352",
+   "fashion-train-16838",
+   "fashion-train-28841",
+   "fashion-train-35511"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B156",
+  "child_ids": [
+   "fashion-train-37232",
+   "fashion-train-42020"
+  ],
+  "member_ids": [
+   "fashion-train-37232",
+   "fashion-train-42020"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B157",
+  "child_ids": [
+   "fashion-train-22665"
+  ],
+  "member_ids": [
+   "fashion-train-22665"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B158",
+  "child_ids": [
+   "fashion-train-02390",
+   "fashion-train-02591",
+   "fashion-train-07863",
+   "fashion-train-13370",
+   "fashion-train-19007",
+   "fashion-train-20126",
+   "fashion-train-20307",
+   "fashion-train-36080",
+   "fashion-train-39444",
+   "fashion-train-41158",
+   "fashion-train-42819",
+   "fashion-train-55417",
+   "fashion-train-59829",
+   "fashion-train-59970"
+  ],
+  "member_ids": [
+   "fashion-train-02390",
+   "fashion-train-02591",
+   "fashion-train-07863",
+   "fashion-train-13370",
+   "fashion-train-19007",
+   "fashion-train-20126",
+   "fashion-train-20307",
+   "fashion-train-36080",
+   "fashion-train-39444",
+   "fashion-train-41158",
+   "fashion-train-42819",
+   "fashion-train-55417",
+   "fashion-train-59829",
+   "fashion-train-59970"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B159",
+  "child_ids": [
+   "fashion-train-18220",
+   "fashion-train-37070",
+   "fashion-train-52956",
+   "fashion-train-55610"
+  ],
+  "member_ids": [
+   "fashion-train-18220",
+   "fashion-train-37070",
+   "fashion-train-52956",
+   "fashion-train-55610"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B160",
+  "child_ids": [
+   "fashion-train-03665",
+   "fashion-train-15604",
+   "fashion-train-22531",
+   "fashion-train-33350",
+   "fashion-train-35073",
+   "fashion-train-36430",
+   "fashion-train-37742",
+   "fashion-train-43581",
+   "fashion-train-46611",
+   "fashion-train-48234",
+   "fashion-train-49224",
+   "fashion-train-51068"
+  ],
+  "member_ids": [
+   "fashion-train-03665",
+   "fashion-train-15604",
+   "fashion-train-22531",
+   "fashion-train-33350",
+   "fashion-train-35073",
+   "fashion-train-36430",
+   "fashion-train-37742",
+   "fashion-train-43581",
+   "fashion-train-46611",
+   "fashion-train-48234",
+   "fashion-train-49224",
+   "fashion-train-51068"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B161",
+  "child_ids": [
+   "fashion-train-06432",
+   "fashion-train-11734"
+  ],
+  "member_ids": [
+   "fashion-train-06432",
+   "fashion-train-11734"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B162",
+  "child_ids": [
+   "fashion-train-06293",
+   "fashion-train-23228",
+   "fashion-train-30349",
+   "fashion-train-47591"
+  ],
+  "member_ids": [
+   "fashion-train-06293",
+   "fashion-train-23228",
+   "fashion-train-30349",
+   "fashion-train-47591"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B163",
+  "child_ids": [
+   "fashion-train-01956",
+   "fashion-train-56729"
+  ],
+  "member_ids": [
+   "fashion-train-01956",
+   "fashion-train-56729"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B164",
+  "child_ids": [
+   "fashion-train-02743",
+   "fashion-train-16115",
+   "fashion-train-25463",
+   "fashion-train-31734"
+  ],
+  "member_ids": [
+   "fashion-train-02743",
+   "fashion-train-16115",
+   "fashion-train-25463",
+   "fashion-train-31734"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B165",
+  "child_ids": [
+   "fashion-train-05049",
+   "fashion-train-27729",
+   "fashion-train-33790"
+  ],
+  "member_ids": [
+   "fashion-train-05049",
+   "fashion-train-27729",
+   "fashion-train-33790"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B166",
+  "child_ids": [
+   "fashion-train-01414",
+   "fashion-train-39471",
+   "fashion-train-47567"
+  ],
+  "member_ids": [
+   "fashion-train-01414",
+   "fashion-train-39471",
+   "fashion-train-47567"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B167",
+  "child_ids": [
+   "fashion-train-02037",
+   "fashion-train-03050",
+   "fashion-train-04944",
+   "fashion-train-09294",
+   "fashion-train-14972",
+   "fashion-train-25866",
+   "fashion-train-33738",
+   "fashion-train-39944",
+   "fashion-train-50864",
+   "fashion-train-51854",
+   "fashion-train-53466",
+   "fashion-train-54627",
+   "fashion-train-55437",
+   "fashion-train-55740"
+  ],
+  "member_ids": [
+   "fashion-train-02037",
+   "fashion-train-03050",
+   "fashion-train-04944",
+   "fashion-train-09294",
+   "fashion-train-14972",
+   "fashion-train-25866",
+   "fashion-train-33738",
+   "fashion-train-39944",
+   "fashion-train-50864",
+   "fashion-train-51854",
+   "fashion-train-53466",
+   "fashion-train-54627",
+   "fashion-train-55437",
+   "fashion-train-55740"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B168",
+  "child_ids": [
+   "fashion-train-06543",
+   "fashion-train-07938",
+   "fashion-train-07982",
+   "fashion-train-17600",
+   "fashion-train-23519",
+   "fashion-train-35267",
+   "fashion-train-40953",
+   "fashion-train-45724",
+   "fashion-train-48340",
+   "fashion-train-54569"
+  ],
+  "member_ids": [
+   "fashion-train-06543",
+   "fashion-train-07938",
+   "fashion-train-07982",
+   "fashion-train-17600",
+   "fashion-train-23519",
+   "fashion-train-35267",
+   "fashion-train-40953",
+   "fashion-train-45724",
+   "fashion-train-48340",
+   "fashion-train-54569"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B169",
+  "child_ids": [
+   "fashion-train-48472"
+  ],
+  "member_ids": [
+   "fashion-train-48472"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B170",
+  "child_ids": [
+   "fashion-train-25004"
+  ],
+  "member_ids": [
+   "fashion-train-25004"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B171",
+  "child_ids": [
+   "fashion-train-05866",
+   "fashion-train-06345",
+   "fashion-train-06712",
+   "fashion-train-07532",
+   "fashion-train-07866",
+   "fashion-train-08488",
+   "fashion-train-08895",
+   "fashion-train-10748",
+   "fashion-train-12302",
+   "fashion-train-14257",
+   "fashion-train-17671",
+   "fashion-train-19100",
+   "fashion-train-21349",
+   "fashion-train-21610",
+   "fashion-train-21638",
+   "fashion-train-21881",
+   "fashion-train-27171",
+   "fashion-train-28776",
+   "fashion-train-29978",
+   "fashion-train-31703",
+   "fashion-train-33704",
+   "fashion-train-35230",
+   "fashion-train-36860",
+   "fashion-train-39305",
+   "fashion-train-40546",
+   "fashion-train-43405",
+   "fashion-train-43846",
+   "fashion-train-44462",
+   "fashion-train-47575",
+   "fashion-train-48690",
+   "fashion-train-49945",
+   "fashion-train-50327",
+   "fashion-train-52383",
+   "fashion-train-54358",
+   "fashion-train-56736",
+   "fashion-train-57160",
+   "fashion-train-59825"
+  ],
+  "member_ids": [
+   "fashion-train-05866",
+   "fashion-train-06345",
+   "fashion-train-06712",
+   "fashion-train-07532",
+   "fashion-train-07866",
+   "fashion-train-08488",
+   "fashion-train-08895",
+   "fashion-train-10748",
+   "fashion-train-12302",
+   "fashion-train-14257",
+   "fashion-train-17671",
+   "fashion-train-19100",
+   "fashion-train-21349",
+   "fashion-train-21610",
+   "fashion-train-21638",
+   "fashion-train-21881",
+   "fashion-train-27171",
+   "fashion-train-28776",
+   "fashion-train-29978",
+   "fashion-train-31703",
+   "fashion-train-33704",
+   "fashion-train-35230",
+   "fashion-train-36860",
+   "fashion-train-39305",
+   "fashion-train-40546",
+   "fashion-train-43405",
+   "fashion-train-43846",
+   "fashion-train-44462",
+   "fashion-train-47575",
+   "fashion-train-48690",
+   "fashion-train-49945",
+   "fashion-train-50327",
+   "fashion-train-52383",
+   "fashion-train-54358",
+   "fashion-train-56736",
+   "fashion-train-57160",
+   "fashion-train-59825"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B172",
+  "child_ids": [
+   "fashion-train-00923",
+   "fashion-train-54751"
+  ],
+  "member_ids": [
+   "fashion-train-00923",
+   "fashion-train-54751"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B173",
+  "child_ids": [
+   "fashion-train-36607"
+  ],
+  "member_ids": [
+   "fashion-train-36607"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B174",
+  "child_ids": [
+   "fashion-train-09847",
+   "fashion-train-26679",
+   "fashion-train-58285"
+  ],
+  "member_ids": [
+   "fashion-train-09847",
+   "fashion-train-26679",
+   "fashion-train-58285"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B175",
+  "child_ids": [
+   "fashion-train-00091",
+   "fashion-train-01037",
+   "fashion-train-02891",
+   "fashion-train-03970",
+   "fashion-train-04025",
+   "fashion-train-05609",
+   "fashion-train-09606",
+   "fashion-train-13160",
+   "fashion-train-15512",
+   "fashion-train-15857",
+   "fashion-train-15890",
+   "fashion-train-16428",
+   "fashion-train-19265",
+   "fashion-train-20244",
+   "fashion-train-23226",
+   "fashion-train-23876",
+   "fashion-train-28282",
+   "fashion-train-28345",
+   "fashion-train-29450",
+   "fashion-train-29650",
+   "fashion-train-30016",
+   "fashion-train-32011",
+   "fashion-train-37858",
+   "fashion-train-38742",
+   "fashion-train-42034",
+   "fashion-train-43959",
+   "fashion-train-45782",
+   "fashion-train-50122",
+   "fashion-train-50139",
+   "fashion-train-51493",
+   "fashion-train-52682",
+   "fashion-train-53348",
+   "fashion-train-54101",
+   "fashion-train-55700",
+   "fashion-train-56412",
+   "fashion-train-56563",
+   "fashion-train-58143",
+   "fashion-train-59720"
+  ],
+  "member_ids": [
+   "fashion-train-00091",
+   "fashion-train-01037",
+   "fashion-train-02891",
+   "fashion-train-03970",
+   "fashion-train-04025",
+   "fashion-train-05609",
+   "fashion-train-09606",
+   "fashion-train-13160",
+   "fashion-train-15512",
+   "fashion-train-15857",
+   "fashion-train-15890",
+   "fashion-train-16428",
+   "fashion-train-19265",
+   "fashion-train-20244",
+   "fashion-train-23226",
+   "fashion-train-23876",
+   "fashion-train-28282",
+   "fashion-train-28345",
+   "fashion-train-29450",
+   "fashion-train-29650",
+   "fashion-train-30016",
+   "fashion-train-32011",
+   "fashion-train-37858",
+   "fashion-train-38742",
+   "fashion-train-42034",
+   "fashion-train-43959",
+   "fashion-train-45782",
+   "fashion-train-50122",
+   "fashion-train-50139",
+   "fashion-train-51493",
+   "fashion-train-52682",
+   "fashion-train-53348",
+   "fashion-train-54101",
+   "fashion-train-55700",
+   "fashion-train-56412",
+   "fashion-train-56563",
+   "fashion-train-58143",
+   "fashion-train-59720"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B176",
+  "child_ids": [
+   "fashion-train-15985",
+   "fashion-train-30979",
+   "fashion-train-42672",
+   "fashion-train-44798"
+  ],
+  "member_ids": [
+   "fashion-train-15985",
+   "fashion-train-30979",
+   "fashion-train-42672",
+   "fashion-train-44798"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B177",
+  "child_ids": [
+   "fashion-train-08205",
+   "fashion-train-26404",
+   "fashion-train-29441",
+   "fashion-train-30983",
+   "fashion-train-36481",
+   "fashion-train-37778",
+   "fashion-train-40690",
+   "fashion-train-42642",
+   "fashion-train-44813"
+  ],
+  "member_ids": [
+   "fashion-train-08205",
+   "fashion-train-26404",
+   "fashion-train-29441",
+   "fashion-train-30983",
+   "fashion-train-36481",
+   "fashion-train-37778",
+   "fashion-train-40690",
+   "fashion-train-42642",
+   "fashion-train-44813"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B178",
+  "child_ids": [
+   "fashion-train-01143",
+   "fashion-train-03548",
+   "fashion-train-10243",
+   "fashion-train-27580",
+   "fashion-train-47576",
+   "fashion-train-59905"
+  ],
+  "member_ids": [
+   "fashion-train-01143",
+   "fashion-train-03548",
+   "fashion-train-10243",
+   "fashion-train-27580",
+   "fashion-train-47576",
+   "fashion-train-59905"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B179",
+  "child_ids": [
+   "fashion-train-13477",
+   "fashion-train-15532",
+   "fashion-train-21818"
+  ],
+  "member_ids": [
+   "fashion-train-13477",
+   "fashion-train-15532",
+   "fashion-train-21818"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B180",
+  "child_ids": [
+   "fashion-train-08723",
+   "fashion-train-22260",
+   "fashion-train-25263",
+   "fashion-train-34061"
+  ],
+  "member_ids": [
+   "fashion-train-08723",
+   "fashion-train-22260",
+   "fashion-train-25263",
+   "fashion-train-34061"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B181",
+  "child_ids": [
+   "fashion-train-01896",
+   "fashion-train-08818",
+   "fashion-train-17215",
+   "fashion-train-17961",
+   "fashion-train-21789",
+   "fashion-train-26329",
+   "fashion-train-27101",
+   "fashion-train-32287",
+   "fashion-train-52054"
+  ],
+  "member_ids": [
+   "fashion-train-01896",
+   "fashion-train-08818",
+   "fashion-train-17215",
+   "fashion-train-17961",
+   "fashion-train-21789",
+   "fashion-train-26329",
+   "fashion-train-27101",
+   "fashion-train-32287",
+   "fashion-train-52054"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B182",
+  "child_ids": [
+   "fashion-train-07569",
+   "fashion-train-57629"
+  ],
+  "member_ids": [
+   "fashion-train-07569",
+   "fashion-train-57629"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B183",
+  "child_ids": [
+   "fashion-train-27930",
+   "fashion-train-28065",
+   "fashion-train-35723",
+   "fashion-train-55416"
+  ],
+  "member_ids": [
+   "fashion-train-27930",
+   "fashion-train-28065",
+   "fashion-train-35723",
+   "fashion-train-55416"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B184",
+  "child_ids": [
+   "fashion-train-05729",
+   "fashion-train-22095",
+   "fashion-train-23335",
+   "fashion-train-29309",
+   "fashion-train-35597",
+   "fashion-train-40323"
+  ],
+  "member_ids": [
+   "fashion-train-05729",
+   "fashion-train-22095",
+   "fashion-train-23335",
+   "fashion-train-29309",
+   "fashion-train-35597",
+   "fashion-train-40323"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B185",
+  "child_ids": [
+   "fashion-train-42408",
+   "fashion-train-51909"
+  ],
+  "member_ids": [
+   "fashion-train-42408",
+   "fashion-train-51909"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B186",
+  "child_ids": [
+   "fashion-train-16931",
+   "fashion-train-21191",
+   "fashion-train-27118",
+   "fashion-train-31305",
+   "fashion-train-44356",
+   "fashion-train-47513",
+   "fashion-train-48677",
+   "fashion-train-52669",
+   "fashion-train-52914",
+   "fashion-train-55234"
+  ],
+  "member_ids": [
+   "fashion-train-16931",
+   "fashion-train-21191",
+   "fashion-train-27118",
+   "fashion-train-31305",
+   "fashion-train-44356",
+   "fashion-train-47513",
+   "fashion-train-48677",
+   "fashion-train-52669",
+   "fashion-train-52914",
+   "fashion-train-55234"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B187",
+  "child_ids": [
+   "fashion-train-00265",
+   "fashion-train-01015",
+   "fashion-train-04335",
+   "fashion-train-16882",
+   "fashion-train-29472",
+   "fashion-train-30710",
+   "fashion-train-34228",
+   "fashion-train-34798",
+   "fashion-train-36374",
+   "fashion-train-37922",
+   "fashion-train-50745",
+   "fashion-train-51326"
+  ],
+  "member_ids": [
+   "fashion-train-00265",
+   "fashion-train-01015",
+   "fashion-train-04335",
+   "fashion-train-16882",
+   "fashion-train-29472",
+   "fashion-train-30710",
+   "fashion-train-34228",
+   "fashion-train-34798",
+   "fashion-train-36374",
+   "fashion-train-37922",
+   "fashion-train-50745",
+   "fashion-train-51326"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B188",
+  "child_ids": [
+   "fashion-train-01330",
+   "fashion-train-31145",
+   "fashion-train-54550",
+   "fashion-train-55669"
+  ],
+  "member_ids": [
+   "fashion-train-01330",
+   "fashion-train-31145",
+   "fashion-train-54550",
+   "fashion-train-55669"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B189",
+  "child_ids": [
+   "fashion-train-00323",
+   "fashion-train-02478",
+   "fashion-train-06255",
+   "fashion-train-10467",
+   "fashion-train-10800",
+   "fashion-train-17588",
+   "fashion-train-21649",
+   "fashion-train-23647",
+   "fashion-train-26261",
+   "fashion-train-26351",
+   "fashion-train-26919",
+   "fashion-train-29209",
+   "fashion-train-31233",
+   "fashion-train-31700",
+   "fashion-train-32693",
+   "fashion-train-34315",
+   "fashion-train-34499",
+   "fashion-train-38241",
+   "fashion-train-41877",
+   "fashion-train-51693",
+   "fashion-train-52283",
+   "fashion-train-52955"
+  ],
+  "member_ids": [
+   "fashion-train-00323",
+   "fashion-train-02478",
+   "fashion-train-06255",
+   "fashion-train-10467",
+   "fashion-train-10800",
+   "fashion-train-17588",
+   "fashion-train-21649",
+   "fashion-train-23647",
+   "fashion-train-26261",
+   "fashion-train-26351",
+   "fashion-train-26919",
+   "fashion-train-29209",
+   "fashion-train-31233",
+   "fashion-train-31700",
+   "fashion-train-32693",
+   "fashion-train-34315",
+   "fashion-train-34499",
+   "fashion-train-38241",
+   "fashion-train-41877",
+   "fashion-train-51693",
+   "fashion-train-52283",
+   "fashion-train-52955"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B190",
+  "child_ids": [
+   "fashion-train-31085",
+   "fashion-train-38977"
+  ],
+  "member_ids": [
+   "fashion-train-31085",
+   "fashion-train-38977"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B191",
+  "child_ids": [
+   "fashion-train-15373",
+   "fashion-train-21314",
+   "fashion-train-24807",
+   "fashion-train-26219",
+   "fashion-train-26360",
+   "fashion-train-30712",
+   "fashion-train-34869",
+   "fashion-train-36043",
+   "fashion-train-36257",
+   "fashion-train-37657",
+   "fashion-train-40415",
+   "fashion-train-54041",
+   "fashion-train-57528"
+  ],
+  "member_ids": [
+   "fashion-train-15373",
+   "fashion-train-21314",
+   "fashion-train-24807",
+   "fashion-train-26219",
+   "fashion-train-26360",
+   "fashion-train-30712",
+   "fashion-train-34869",
+   "fashion-train-36043",
+   "fashion-train-36257",
+   "fashion-train-37657",
+   "fashion-train-40415",
+   "fashion-train-54041",
+   "fashion-train-57528"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B192",
+  "child_ids": [
+   "fashion-train-43286"
+  ],
+  "member_ids": [
+   "fashion-train-43286"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B193",
+  "child_ids": [
+   "fashion-train-02944",
+   "fashion-train-07680",
+   "fashion-train-09571",
+   "fashion-train-11626",
+   "fashion-train-12816",
+   "fashion-train-33057",
+   "fashion-train-34804",
+   "fashion-train-39296",
+   "fashion-train-40008",
+   "fashion-train-44004",
+   "fashion-train-50358",
+   "fashion-train-55506"
+  ],
+  "member_ids": [
+   "fashion-train-02944",
+   "fashion-train-07680",
+   "fashion-train-09571",
+   "fashion-train-11626",
+   "fashion-train-12816",
+   "fashion-train-33057",
+   "fashion-train-34804",
+   "fashion-train-39296",
+   "fashion-train-40008",
+   "fashion-train-44004",
+   "fashion-train-50358",
+   "fashion-train-55506"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B194",
+  "child_ids": [
+   "fashion-train-00879",
+   "fashion-train-09741",
+   "fashion-train-30503",
+   "fashion-train-33404",
+   "fashion-train-33916",
+   "fashion-train-34434",
+   "fashion-train-40111",
+   "fashion-train-41429",
+   "fashion-train-52124",
+   "fashion-train-55925",
+   "fashion-train-56549",
+   "fashion-train-57947"
+  ],
+  "member_ids": [
+   "fashion-train-00879",
+   "fashion-train-09741",
+   "fashion-train-30503",
+   "fashion-train-33404",
+   "fashion-train-33916",
+   "fashion-train-34434",
+   "fashion-train-40111",
+   "fashion-train-41429",
+   "fashion-train-52124",
+   "fashion-train-55925",
+   "fashion-train-56549",
+   "fashion-train-57947"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B195",
+  "child_ids": [
+   "fashion-train-08343",
+   "fashion-train-51346"
+  ],
+  "member_ids": [
+   "fashion-train-08343",
+   "fashion-train-51346"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B196",
+  "child_ids": [
+   "fashion-train-04913",
+   "fashion-train-18384",
+   "fashion-train-18898",
+   "fashion-train-26937",
+   "fashion-train-30179",
+   "fashion-train-54565",
+   "fashion-train-56465"
+  ],
+  "member_ids": [
+   "fashion-train-04913",
+   "fashion-train-18384",
+   "fashion-train-18898",
+   "fashion-train-26937",
+   "fashion-train-30179",
+   "fashion-train-54565",
+   "fashion-train-56465"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B197",
+  "child_ids": [
+   "fashion-train-29878"
+  ],
+  "member_ids": [
+   "fashion-train-29878"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B198",
+  "child_ids": [
+   "fashion-train-18399",
+   "fashion-train-23387",
+   "fashion-train-24982",
+   "fashion-train-28201",
+   "fashion-train-28344",
+   "fashion-train-36886",
+   "fashion-train-41129",
+   "fashion-train-50174",
+   "fashion-train-53464"
+  ],
+  "member_ids": [
+   "fashion-train-18399",
+   "fashion-train-23387",
+   "fashion-train-24982",
+   "fashion-train-28201",
+   "fashion-train-28344",
+   "fashion-train-36886",
+   "fashion-train-41129",
+   "fashion-train-50174",
+   "fashion-train-53464"
+  ]
+ },
+ {
+  "level": 1,
+  "node_id": "B199",
+  "child_ids": [
+   "fashion-train-11586",
+   "fashion-train-29660",
+   "fashion-train-36631",
+   "fashion-train-47822",
+   "fashion-train-48696",
+   "fashion-train-49455",
+   "fashion-train-57777"
+  ],
+  "member_ids": [
+   "fashion-train-11586",
+   "fashion-train-29660",
+   "fashion-train-36631",
+   "fashion-train-47822",
+   "fashion-train-48696",
+   "fashion-train-49455",
+   "fashion-train-57777"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A0",
+  "child_ids": [
+   "B79",
+   "B104",
+   "B152",
+   "B177",
+   "B195"
+  ],
+  "member_ids": [
+   "fashion-train-03886",
+   "fashion-train-06587",
+   "fashion-train-11466",
+   "fashion-train-15235",
+   "fashion-train-26328",
+   "fashion-train-26877",
+   "fashion-train-28454",
+   "fashion-train-28476",
+   "fashion-train-30248",
+   "fashion-train-32522",
+   "fashion-train-36790",
+   "fashion-train-36861",
+   "fashion-train-36945",
+   "fashion-train-38178",
+   "fashion-train-42386",
+   "fashion-train-45160",
+   "fashion-train-45513",
+   "fashion-train-45519",
+   "fashion-train-45566",
+   "fashion-train-46132",
+   "fashion-train-46713",
+   "fashion-train-46802",
+   "fashion-train-54469",
+   "fashion-train-59244",
+   "fashion-train-04412",
+   "fashion-train-35834",
+   "fashion-train-07753",
+   "fashion-train-08582",
+   "fashion-train-10580",
+   "fashion-train-11802",
+   "fashion-train-18053",
+   "fashion-train-18412",
+   "fashion-train-20269",
+   "fashion-train-24625",
+   "fashion-train-28086",
+   "fashion-train-28483",
+   "fashion-train-29611",
+   "fashion-train-31242",
+   "fashion-train-37386",
+   "fashion-train-38125",
+   "fashion-train-38224",
+   "fashion-train-42963",
+   "fashion-train-46468",
+   "fashion-train-53211",
+   "fashion-train-55877",
+   "fashion-train-08205",
+   "fashion-train-26404",
+   "fashion-train-29441",
+   "fashion-train-30983",
+   "fashion-train-36481",
+   "fashion-train-37778",
+   "fashion-train-40690",
+   "fashion-train-42642",
+   "fashion-train-44813",
+   "fashion-train-08343",
+   "fashion-train-51346"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A1",
+  "child_ids": [
+   "B43",
+   "B69",
+   "B123",
+   "B126"
+  ],
+  "member_ids": [
+   "fashion-train-06729",
+   "fashion-train-03758",
+   "fashion-train-06553",
+   "fashion-train-13043",
+   "fashion-train-17899",
+   "fashion-train-21342",
+   "fashion-train-25461",
+   "fashion-train-34163",
+   "fashion-train-42639",
+   "fashion-train-45637",
+   "fashion-train-45972",
+   "fashion-train-15894",
+   "fashion-train-53395",
+   "fashion-train-05157",
+   "fashion-train-27831",
+   "fashion-train-31680",
+   "fashion-train-49044"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A2",
+  "child_ids": [
+   "B15",
+   "B57",
+   "B67",
+   "B70",
+   "B173",
+   "B182",
+   "B196"
+  ],
+  "member_ids": [
+   "fashion-train-11022",
+   "fashion-train-26913",
+   "fashion-train-00218",
+   "fashion-train-00422",
+   "fashion-train-01233",
+   "fashion-train-01718",
+   "fashion-train-02335",
+   "fashion-train-03231",
+   "fashion-train-03951",
+   "fashion-train-05556",
+   "fashion-train-07974",
+   "fashion-train-09149",
+   "fashion-train-11167",
+   "fashion-train-15507",
+   "fashion-train-15987",
+   "fashion-train-18000",
+   "fashion-train-18075",
+   "fashion-train-18179",
+   "fashion-train-22627",
+   "fashion-train-22750",
+   "fashion-train-24457",
+   "fashion-train-25253",
+   "fashion-train-30178",
+   "fashion-train-33011",
+   "fashion-train-33509",
+   "fashion-train-37516",
+   "fashion-train-37697",
+   "fashion-train-40347",
+   "fashion-train-42464",
+   "fashion-train-44693",
+   "fashion-train-45128",
+   "fashion-train-49902",
+   "fashion-train-56192",
+   "fashion-train-21970",
+   "fashion-train-38183",
+   "fashion-train-38812",
+   "fashion-train-27870",
+   "fashion-train-34013",
+   "fashion-train-36607",
+   "fashion-train-07569",
+   "fashion-train-57629",
+   "fashion-train-04913",
+   "fashion-train-18384",
+   "fashion-train-18898",
+   "fashion-train-26937",
+   "fashion-train-30179",
+   "fashion-train-54565",
+   "fashion-train-56465"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A3",
+  "child_ids": [
+   "B40",
+   "B74",
+   "B83",
+   "B95",
+   "B137",
+   "B140",
+   "B199"
+  ],
+  "member_ids": [
+   "fashion-train-14606",
+   "fashion-train-24699",
+   "fashion-train-28169",
+   "fashion-train-35630",
+   "fashion-train-38883",
+   "fashion-train-38978",
+   "fashion-train-39169",
+   "fashion-train-44630",
+   "fashion-train-50604",
+   "fashion-train-52020",
+   "fashion-train-52903",
+   "fashion-train-56079",
+   "fashion-train-38301",
+   "fashion-train-53024",
+   "fashion-train-01677",
+   "fashion-train-23994",
+   "fashion-train-31797",
+   "fashion-train-47416",
+   "fashion-train-34496",
+   "fashion-train-37562",
+   "fashion-train-38461",
+   "fashion-train-46351",
+   "fashion-train-46648",
+   "fashion-train-48605",
+   "fashion-train-54474",
+   "fashion-train-12609",
+   "fashion-train-31735",
+   "fashion-train-56064",
+   "fashion-train-11586",
+   "fashion-train-29660",
+   "fashion-train-36631",
+   "fashion-train-47822",
+   "fashion-train-48696",
+   "fashion-train-49455",
+   "fashion-train-57777"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A4",
+  "child_ids": [
+   "B105",
+   "B112",
+   "B115",
+   "B179",
+   "B189"
+  ],
+  "member_ids": [
+   "fashion-train-02255",
+   "fashion-train-10296",
+   "fashion-train-22741",
+   "fashion-train-03126",
+   "fashion-train-13685",
+   "fashion-train-13769",
+   "fashion-train-22769",
+   "fashion-train-24566",
+   "fashion-train-24760",
+   "fashion-train-29937",
+   "fashion-train-33347",
+   "fashion-train-34227",
+   "fashion-train-34879",
+   "fashion-train-39079",
+   "fashion-train-41065",
+   "fashion-train-56886",
+   "fashion-train-57430",
+   "fashion-train-00672",
+   "fashion-train-02983",
+   "fashion-train-08746",
+   "fashion-train-30449",
+   "fashion-train-37185",
+   "fashion-train-40459",
+   "fashion-train-42304",
+   "fashion-train-45196",
+   "fashion-train-49939",
+   "fashion-train-55069",
+   "fashion-train-55472",
+   "fashion-train-55965",
+   "fashion-train-13477",
+   "fashion-train-15532",
+   "fashion-train-21818",
+   "fashion-train-00323",
+   "fashion-train-02478",
+   "fashion-train-06255",
+   "fashion-train-10467",
+   "fashion-train-10800",
+   "fashion-train-17588",
+   "fashion-train-21649",
+   "fashion-train-23647",
+   "fashion-train-26261",
+   "fashion-train-26351",
+   "fashion-train-26919",
+   "fashion-train-29209",
+   "fashion-train-31233",
+   "fashion-train-31700",
+   "fashion-train-32693",
+   "fashion-train-34315",
+   "fashion-train-34499",
+   "fashion-train-38241",
+   "fashion-train-41877",
+   "fashion-train-51693",
+   "fashion-train-52283",
+   "fashion-train-52955"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A5",
+  "child_ids": [
+   "B175"
+  ],
+  "member_ids": [
+   "fashion-train-00091",
+   "fashion-train-01037",
+   "fashion-train-02891",
+   "fashion-train-03970",
+   "fashion-train-04025",
+   "fashion-train-05609",
+   "fashion-train-09606",
+   "fashion-train-13160",
+   "fashion-train-15512",
+   "fashion-train-15857",
+   "fashion-train-15890",
+   "fashion-train-16428",
+   "fashion-train-19265",
+   "fashion-train-20244",
+   "fashion-train-23226",
+   "fashion-train-23876",
+   "fashion-train-28282",
+   "fashion-train-28345",
+   "fashion-train-29450",
+   "fashion-train-29650",
+   "fashion-train-30016",
+   "fashion-train-32011",
+   "fashion-train-37858",
+   "fashion-train-38742",
+   "fashion-train-42034",
+   "fashion-train-43959",
+   "fashion-train-45782",
+   "fashion-train-50122",
+   "fashion-train-50139",
+   "fashion-train-51493",
+   "fashion-train-52682",
+   "fashion-train-53348",
+   "fashion-train-54101",
+   "fashion-train-55700",
+   "fashion-train-56412",
+   "fashion-train-56563",
+   "fashion-train-58143",
+   "fashion-train-59720"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A6",
+  "child_ids": [
+   "B160"
+  ],
+  "member_ids": [
+   "fashion-train-03665",
+   "fashion-train-15604",
+   "fashion-train-22531",
+   "fashion-train-33350",
+   "fashion-train-35073",
+   "fashion-train-36430",
+   "fashion-train-37742",
+   "fashion-train-43581",
+   "fashion-train-46611",
+   "fashion-train-48234",
+   "fashion-train-49224",
+   "fashion-train-51068"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A7",
+  "child_ids": [
+   "B61"
+  ],
+  "member_ids": [
+   "fashion-train-09985",
+   "fashion-train-12172",
+   "fashion-train-14306",
+   "fashion-train-14633",
+   "fashion-train-17086",
+   "fashion-train-55575",
+   "fashion-train-57972",
+   "fashion-train-59425"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A8",
+  "child_ids": [
+   "B132",
+   "B135",
+   "B139",
+   "B145",
+   "B149",
+   "B161",
+   "B169",
+   "B171",
+   "B187",
+   "B190",
+   "B194",
+   "B197"
+  ],
+  "member_ids": [
+   "fashion-train-07895",
+   "fashion-train-08583",
+   "fashion-train-09382",
+   "fashion-train-24585",
+   "fashion-train-34785",
+   "fashion-train-37665",
+   "fashion-train-43928",
+   "fashion-train-48265",
+   "fashion-train-34241",
+   "fashion-train-46318",
+   "fashion-train-20416",
+   "fashion-train-29594",
+   "fashion-train-33535",
+   "fashion-train-35217",
+   "fashion-train-42032",
+   "fashion-train-25214",
+   "fashion-train-43454",
+   "fashion-train-08133",
+   "fashion-train-42891",
+   "fashion-train-06432",
+   "fashion-train-11734",
+   "fashion-train-48472",
+   "fashion-train-05866",
+   "fashion-train-06345",
+   "fashion-train-06712",
+   "fashion-train-07532",
+   "fashion-train-07866",
+   "fashion-train-08488",
+   "fashion-train-08895",
+   "fashion-train-10748",
+   "fashion-train-12302",
+   "fashion-train-14257",
+   "fashion-train-17671",
+   "fashion-train-19100",
+   "fashion-train-21349",
+   "fashion-train-21610",
+   "fashion-train-21638",
+   "fashion-train-21881",
+   "fashion-train-27171",
+   "fashion-train-28776",
+   "fashion-train-29978",
+   "fashion-train-31703",
+   "fashion-train-33704",
+   "fashion-train-35230",
+   "fashion-train-36860",
+   "fashion-train-39305",
+   "fashion-train-40546",
+   "fashion-train-43405",
+   "fashion-train-43846",
+   "fashion-train-44462",
+   "fashion-train-47575",
+   "fashion-train-48690",
+   "fashion-train-49945",
+   "fashion-train-50327",
+   "fashion-train-52383",
+   "fashion-train-54358",
+   "fashion-train-56736",
+   "fashion-train-57160",
+   "fashion-train-59825",
+   "fashion-train-00265",
+   "fashion-train-01015",
+   "fashion-train-04335",
+   "fashion-train-16882",
+   "fashion-train-29472",
+   "fashion-train-30710",
+   "fashion-train-34228",
+   "fashion-train-34798",
+   "fashion-train-36374",
+   "fashion-train-37922",
+   "fashion-train-50745",
+   "fashion-train-51326",
+   "fashion-train-31085",
+   "fashion-train-38977",
+   "fashion-train-00879",
+   "fashion-train-09741",
+   "fashion-train-30503",
+   "fashion-train-33404",
+   "fashion-train-33916",
+   "fashion-train-34434",
+   "fashion-train-40111",
+   "fashion-train-41429",
+   "fashion-train-52124",
+   "fashion-train-55925",
+   "fashion-train-56549",
+   "fashion-train-57947",
+   "fashion-train-29878"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A9",
+  "child_ids": [
+   "B1",
+   "B2",
+   "B6",
+   "B58"
+  ],
+  "member_ids": [
+   "fashion-train-16870",
+   "fashion-train-22458",
+   "fashion-train-13881",
+   "fashion-train-45470",
+   "fashion-train-21926"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A10",
+  "child_ids": [
+   "B111"
+  ],
+  "member_ids": [
+   "fashion-train-01588",
+   "fashion-train-04702",
+   "fashion-train-06480",
+   "fashion-train-24726",
+   "fashion-train-27140",
+   "fashion-train-28774",
+   "fashion-train-31951",
+   "fashion-train-33305",
+   "fashion-train-38990",
+   "fashion-train-45233",
+   "fashion-train-49720"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A11",
+  "child_ids": [
+   "B16",
+   "B32",
+   "B97",
+   "B117",
+   "B125",
+   "B131"
+  ],
+  "member_ids": [
+   "fashion-train-22392",
+   "fashion-train-28732",
+   "fashion-train-58389",
+   "fashion-train-06718",
+   "fashion-train-17435",
+   "fashion-train-22585",
+   "fashion-train-28219",
+   "fashion-train-29423",
+   "fashion-train-16091",
+   "fashion-train-08913",
+   "fashion-train-16045",
+   "fashion-train-28739",
+   "fashion-train-30993",
+   "fashion-train-33679",
+   "fashion-train-44977",
+   "fashion-train-50586",
+   "fashion-train-27392",
+   "fashion-train-44503",
+   "fashion-train-52335",
+   "fashion-train-55834",
+   "fashion-train-31328",
+   "fashion-train-40129"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A12",
+  "child_ids": [
+   "B12",
+   "B14",
+   "B22",
+   "B25",
+   "B27",
+   "B35",
+   "B37",
+   "B75",
+   "B85",
+   "B102",
+   "B170",
+   "B184"
+  ],
+  "member_ids": [
+   "fashion-train-09427",
+   "fashion-train-09471",
+   "fashion-train-10710",
+   "fashion-train-22890",
+   "fashion-train-23718",
+   "fashion-train-28658",
+   "fashion-train-44598",
+   "fashion-train-58188",
+   "fashion-train-58938",
+   "fashion-train-00636",
+   "fashion-train-05693",
+   "fashion-train-40633",
+   "fashion-train-02469",
+   "fashion-train-11401",
+   "fashion-train-39535",
+   "fashion-train-44726",
+   "fashion-train-01517",
+   "fashion-train-07990",
+   "fashion-train-00417",
+   "fashion-train-30027",
+   "fashion-train-40646",
+   "fashion-train-41563",
+   "fashion-train-56495",
+   "fashion-train-58518",
+   "fashion-train-59229",
+   "fashion-train-10591",
+   "fashion-train-12694",
+   "fashion-train-25514",
+   "fashion-train-48247",
+   "fashion-train-57322",
+   "fashion-train-26195",
+   "fashion-train-55378",
+   "fashion-train-58952",
+   "fashion-train-25004",
+   "fashion-train-05729",
+   "fashion-train-22095",
+   "fashion-train-23335",
+   "fashion-train-29309",
+   "fashion-train-35597",
+   "fashion-train-40323"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A13",
+  "child_ids": [
+   "B8",
+   "B21",
+   "B30",
+   "B48",
+   "B92",
+   "B101",
+   "B114",
+   "B116",
+   "B141",
+   "B178"
+  ],
+  "member_ids": [
+   "fashion-train-07213",
+   "fashion-train-33430",
+   "fashion-train-46811",
+   "fashion-train-57038",
+   "fashion-train-41802",
+   "fashion-train-59412",
+   "fashion-train-15355",
+   "fashion-train-28921",
+   "fashion-train-11936",
+   "fashion-train-16599",
+   "fashion-train-17566",
+   "fashion-train-21441",
+   "fashion-train-28333",
+   "fashion-train-30087",
+   "fashion-train-32755",
+   "fashion-train-41510",
+   "fashion-train-43030",
+   "fashion-train-16652",
+   "fashion-train-59511",
+   "fashion-train-22482",
+   "fashion-train-39847",
+   "fashion-train-02369",
+   "fashion-train-20524",
+   "fashion-train-24479",
+   "fashion-train-34842",
+   "fashion-train-48065",
+   "fashion-train-58608",
+   "fashion-train-20442",
+   "fashion-train-31512",
+   "fashion-train-58533",
+   "fashion-train-01143",
+   "fashion-train-03548",
+   "fashion-train-10243",
+   "fashion-train-27580",
+   "fashion-train-47576",
+   "fashion-train-59905"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A14",
+  "child_ids": [
+   "B4",
+   "B5",
+   "B106",
+   "B136"
+  ],
+  "member_ids": [
+   "fashion-train-27995",
+   "fashion-train-01820",
+   "fashion-train-02327",
+   "fashion-train-07643",
+   "fashion-train-12026",
+   "fashion-train-13493",
+   "fashion-train-14691",
+   "fashion-train-15112",
+   "fashion-train-18550",
+   "fashion-train-18658",
+   "fashion-train-20236",
+   "fashion-train-21292",
+   "fashion-train-26332",
+   "fashion-train-27709",
+   "fashion-train-28317",
+   "fashion-train-30682",
+   "fashion-train-30837",
+   "fashion-train-31799",
+   "fashion-train-36824",
+   "fashion-train-37668",
+   "fashion-train-41908",
+   "fashion-train-55369",
+   "fashion-train-55827",
+   "fashion-train-56746",
+   "fashion-train-18959",
+   "fashion-train-39709"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A15",
+  "child_ids": [
+   "B77",
+   "B129",
+   "B134",
+   "B151",
+   "B155",
+   "B166",
+   "B180",
+   "B181"
+  ],
+  "member_ids": [
+   "fashion-train-03384",
+   "fashion-train-34341",
+   "fashion-train-39155",
+   "fashion-train-40972",
+   "fashion-train-53458",
+   "fashion-train-56017",
+   "fashion-train-03381",
+   "fashion-train-04385",
+   "fashion-train-08643",
+   "fashion-train-16105",
+   "fashion-train-18331",
+   "fashion-train-22021",
+   "fashion-train-27297",
+   "fashion-train-36506",
+   "fashion-train-44778",
+   "fashion-train-20488",
+   "fashion-train-24564",
+   "fashion-train-48252",
+   "fashion-train-49023",
+   "fashion-train-51546",
+   "fashion-train-33199",
+   "fashion-train-03352",
+   "fashion-train-16838",
+   "fashion-train-28841",
+   "fashion-train-35511",
+   "fashion-train-01414",
+   "fashion-train-39471",
+   "fashion-train-47567",
+   "fashion-train-08723",
+   "fashion-train-22260",
+   "fashion-train-25263",
+   "fashion-train-34061",
+   "fashion-train-01896",
+   "fashion-train-08818",
+   "fashion-train-17215",
+   "fashion-train-17961",
+   "fashion-train-21789",
+   "fashion-train-26329",
+   "fashion-train-27101",
+   "fashion-train-32287",
+   "fashion-train-52054"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A16",
+  "child_ids": [
+   "B80",
+   "B113"
+  ],
+  "member_ids": [
+   "fashion-train-06880",
+   "fashion-train-09472",
+   "fashion-train-13588",
+   "fashion-train-14639",
+   "fashion-train-16465",
+   "fashion-train-17007",
+   "fashion-train-17235",
+   "fashion-train-21812",
+   "fashion-train-43588",
+   "fashion-train-45540",
+   "fashion-train-50489",
+   "fashion-train-50717",
+   "fashion-train-57137",
+   "fashion-train-59952",
+   "fashion-train-19511",
+   "fashion-train-23557",
+   "fashion-train-41973",
+   "fashion-train-57440"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A17",
+  "child_ids": [
+   "B49",
+   "B108",
+   "B144",
+   "B183",
+   "B192"
+  ],
+  "member_ids": [
+   "fashion-train-51502",
+   "fashion-train-55444",
+   "fashion-train-13134",
+   "fashion-train-19415",
+   "fashion-train-25373",
+   "fashion-train-50351",
+   "fashion-train-27930",
+   "fashion-train-28065",
+   "fashion-train-35723",
+   "fashion-train-55416",
+   "fashion-train-43286"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A18",
+  "child_ids": [
+   "B7",
+   "B10",
+   "B118"
+  ],
+  "member_ids": [
+   "fashion-train-00848",
+   "fashion-train-51084",
+   "fashion-train-09731",
+   "fashion-train-30458",
+   "fashion-train-54548",
+   "fashion-train-08009",
+   "fashion-train-45885"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A19",
+  "child_ids": [
+   "B18",
+   "B168"
+  ],
+  "member_ids": [
+   "fashion-train-07391",
+   "fashion-train-06543",
+   "fashion-train-07938",
+   "fashion-train-07982",
+   "fashion-train-17600",
+   "fashion-train-23519",
+   "fashion-train-35267",
+   "fashion-train-40953",
+   "fashion-train-45724",
+   "fashion-train-48340",
+   "fashion-train-54569"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A20",
+  "child_ids": [
+   "B71",
+   "B91",
+   "B186"
+  ],
+  "member_ids": [
+   "fashion-train-06444",
+   "fashion-train-06710",
+   "fashion-train-11331",
+   "fashion-train-12663",
+   "fashion-train-15957",
+   "fashion-train-16338",
+   "fashion-train-20551",
+   "fashion-train-28573",
+   "fashion-train-35529",
+   "fashion-train-37477",
+   "fashion-train-43305",
+   "fashion-train-46769",
+   "fashion-train-55319",
+   "fashion-train-17126",
+   "fashion-train-26003",
+   "fashion-train-29057",
+   "fashion-train-33671",
+   "fashion-train-37170",
+   "fashion-train-42391",
+   "fashion-train-44017",
+   "fashion-train-46178",
+   "fashion-train-52419",
+   "fashion-train-16931",
+   "fashion-train-21191",
+   "fashion-train-27118",
+   "fashion-train-31305",
+   "fashion-train-44356",
+   "fashion-train-47513",
+   "fashion-train-48677",
+   "fashion-train-52669",
+   "fashion-train-52914",
+   "fashion-train-55234"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A21",
+  "child_ids": [
+   "B44",
+   "B87",
+   "B99",
+   "B127",
+   "B128"
+  ],
+  "member_ids": [
+   "fashion-train-27001",
+   "fashion-train-07786",
+   "fashion-train-42549",
+   "fashion-train-48744",
+   "fashion-train-22284",
+   "fashion-train-43690",
+   "fashion-train-51870",
+   "fashion-train-05204",
+   "fashion-train-09401",
+   "fashion-train-07488",
+   "fashion-train-34362",
+   "fashion-train-39497",
+   "fashion-train-53805"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A22",
+  "child_ids": [
+   "B62"
+  ],
+  "member_ids": [
+   "fashion-train-05328",
+   "fashion-train-09861",
+   "fashion-train-13216",
+   "fashion-train-42246",
+   "fashion-train-50838"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A23",
+  "child_ids": [
+   "B64",
+   "B76"
+  ],
+  "member_ids": [
+   "fashion-train-11113",
+   "fashion-train-50664",
+   "fashion-train-51483",
+   "fashion-train-15583"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A24",
+  "child_ids": [
+   "B17",
+   "B42",
+   "B72",
+   "B138",
+   "B153",
+   "B191"
+  ],
+  "member_ids": [
+   "fashion-train-10508",
+   "fashion-train-34330",
+   "fashion-train-13848",
+   "fashion-train-58584",
+   "fashion-train-15026",
+   "fashion-train-38149",
+   "fashion-train-07380",
+   "fashion-train-11070",
+   "fashion-train-11540",
+   "fashion-train-18247",
+   "fashion-train-22092",
+   "fashion-train-24877",
+   "fashion-train-30423",
+   "fashion-train-31847",
+   "fashion-train-32629",
+   "fashion-train-35964",
+   "fashion-train-36600",
+   "fashion-train-38926",
+   "fashion-train-39325",
+   "fashion-train-40012",
+   "fashion-train-41728",
+   "fashion-train-42348",
+   "fashion-train-43603",
+   "fashion-train-45307",
+   "fashion-train-46808",
+   "fashion-train-48043",
+   "fashion-train-48241",
+   "fashion-train-49823",
+   "fashion-train-51539",
+   "fashion-train-51773",
+   "fashion-train-55068",
+   "fashion-train-15373",
+   "fashion-train-21314",
+   "fashion-train-24807",
+   "fashion-train-26219",
+   "fashion-train-26360",
+   "fashion-train-30712",
+   "fashion-train-34869",
+   "fashion-train-36043",
+   "fashion-train-36257",
+   "fashion-train-37657",
+   "fashion-train-40415",
+   "fashion-train-54041",
+   "fashion-train-57528"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A25",
+  "child_ids": [
+   "B176"
+  ],
+  "member_ids": [
+   "fashion-train-15985",
+   "fashion-train-30979",
+   "fashion-train-42672",
+   "fashion-train-44798"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A26",
+  "child_ids": [
+   "B66",
+   "B78",
+   "B107",
+   "B142",
+   "B146",
+   "B162",
+   "B172"
+  ],
+  "member_ids": [
+   "fashion-train-15097",
+   "fashion-train-21278",
+   "fashion-train-22499",
+   "fashion-train-35021",
+   "fashion-train-36826",
+   "fashion-train-39502",
+   "fashion-train-41749",
+   "fashion-train-49831",
+   "fashion-train-02519",
+   "fashion-train-10231",
+   "fashion-train-14725",
+   "fashion-train-46293",
+   "fashion-train-47580",
+   "fashion-train-00707",
+   "fashion-train-10069",
+   "fashion-train-11225",
+   "fashion-train-37753",
+   "fashion-train-44242",
+   "fashion-train-46362",
+   "fashion-train-50331",
+   "fashion-train-54690",
+   "fashion-train-56318",
+   "fashion-train-06293",
+   "fashion-train-23228",
+   "fashion-train-30349",
+   "fashion-train-47591",
+   "fashion-train-00923",
+   "fashion-train-54751"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A27",
+  "child_ids": [
+   "B13",
+   "B68",
+   "B158"
+  ],
+  "member_ids": [
+   "fashion-train-04302",
+   "fashion-train-38838",
+   "fashion-train-16912",
+   "fashion-train-02390",
+   "fashion-train-02591",
+   "fashion-train-07863",
+   "fashion-train-13370",
+   "fashion-train-19007",
+   "fashion-train-20126",
+   "fashion-train-20307",
+   "fashion-train-36080",
+   "fashion-train-39444",
+   "fashion-train-41158",
+   "fashion-train-42819",
+   "fashion-train-55417",
+   "fashion-train-59829",
+   "fashion-train-59970"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A28",
+  "child_ids": [
+   "B47",
+   "B121",
+   "B185"
+  ],
+  "member_ids": [
+   "fashion-train-15123",
+   "fashion-train-38026",
+   "fashion-train-03002",
+   "fashion-train-06357",
+   "fashion-train-15046",
+   "fashion-train-21628",
+   "fashion-train-31298",
+   "fashion-train-31378",
+   "fashion-train-32418",
+   "fashion-train-37564",
+   "fashion-train-51527",
+   "fashion-train-51874",
+   "fashion-train-53838",
+   "fashion-train-59740",
+   "fashion-train-42408",
+   "fashion-train-51909"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A29",
+  "child_ids": [
+   "B3",
+   "B19",
+   "B20",
+   "B24",
+   "B39",
+   "B94",
+   "B96",
+   "B110",
+   "B120",
+   "B147",
+   "B148",
+   "B154"
+  ],
+  "member_ids": [
+   "fashion-train-35190",
+   "fashion-train-09737",
+   "fashion-train-50913",
+   "fashion-train-57170",
+   "fashion-train-56384",
+   "fashion-train-34671",
+   "fashion-train-50306",
+   "fashion-train-55298",
+   "fashion-train-11276",
+   "fashion-train-29296",
+   "fashion-train-04976",
+   "fashion-train-13363",
+   "fashion-train-15092",
+   "fashion-train-20388",
+   "fashion-train-28178",
+   "fashion-train-39023",
+   "fashion-train-56514",
+   "fashion-train-05360",
+   "fashion-train-25009",
+   "fashion-train-30243",
+   "fashion-train-32425",
+   "fashion-train-32989",
+   "fashion-train-47983",
+   "fashion-train-49124",
+   "fashion-train-51285",
+   "fashion-train-28819",
+   "fashion-train-42481",
+   "fashion-train-09645",
+   "fashion-train-15126",
+   "fashion-train-18792",
+   "fashion-train-24612",
+   "fashion-train-35028",
+   "fashion-train-15217",
+   "fashion-train-18992",
+   "fashion-train-23779",
+   "fashion-train-57549",
+   "fashion-train-08416",
+   "fashion-train-10741",
+   "fashion-train-24323",
+   "fashion-train-59595",
+   "fashion-train-14006"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A30",
+  "child_ids": [
+   "B174"
+  ],
+  "member_ids": [
+   "fashion-train-09847",
+   "fashion-train-26679",
+   "fashion-train-58285"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A31",
+  "child_ids": [
+   "B100"
+  ],
+  "member_ids": [
+   "fashion-train-14922",
+   "fashion-train-20179",
+   "fashion-train-45363",
+   "fashion-train-51113",
+   "fashion-train-56417"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A32",
+  "child_ids": [
+   "B11",
+   "B51",
+   "B56",
+   "B59",
+   "B73",
+   "B98"
+  ],
+  "member_ids": [
+   "fashion-train-11872",
+   "fashion-train-21402",
+   "fashion-train-42225",
+   "fashion-train-05177",
+   "fashion-train-15364",
+   "fashion-train-29200",
+   "fashion-train-41421",
+   "fashion-train-42708",
+   "fashion-train-44437",
+   "fashion-train-20527",
+   "fashion-train-20820",
+   "fashion-train-35868",
+   "fashion-train-40314",
+   "fashion-train-04923",
+   "fashion-train-11467",
+   "fashion-train-27526",
+   "fashion-train-40630",
+   "fashion-train-40917",
+   "fashion-train-07254",
+   "fashion-train-54827",
+   "fashion-train-54921"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A33",
+  "child_ids": [
+   "B26",
+   "B36",
+   "B63",
+   "B86",
+   "B109",
+   "B157",
+   "B165",
+   "B188"
+  ],
+  "member_ids": [
+   "fashion-train-51101",
+   "fashion-train-56229",
+   "fashion-train-03028",
+   "fashion-train-06943",
+   "fashion-train-37690",
+   "fashion-train-05130",
+   "fashion-train-31631",
+   "fashion-train-42503",
+   "fashion-train-45551",
+   "fashion-train-34290",
+   "fashion-train-38961",
+   "fashion-train-41253",
+   "fashion-train-53670",
+   "fashion-train-53891",
+   "fashion-train-54824",
+   "fashion-train-07830",
+   "fashion-train-21669",
+   "fashion-train-31836",
+   "fashion-train-22665",
+   "fashion-train-05049",
+   "fashion-train-27729",
+   "fashion-train-33790",
+   "fashion-train-01330",
+   "fashion-train-31145",
+   "fashion-train-54550",
+   "fashion-train-55669"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A34",
+  "child_ids": [
+   "B41",
+   "B52",
+   "B82",
+   "B89",
+   "B93",
+   "B122",
+   "B156"
+  ],
+  "member_ids": [
+   "fashion-train-22180",
+   "fashion-train-27536",
+   "fashion-train-31730",
+   "fashion-train-54353",
+   "fashion-train-22804",
+   "fashion-train-19706",
+   "fashion-train-20996",
+   "fashion-train-45775",
+   "fashion-train-16781",
+   "fashion-train-40585",
+   "fashion-train-02754",
+   "fashion-train-10315",
+   "fashion-train-28595",
+   "fashion-train-47894",
+   "fashion-train-59158",
+   "fashion-train-32475",
+   "fashion-train-59761",
+   "fashion-train-37232",
+   "fashion-train-42020"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A35",
+  "child_ids": [
+   "B65",
+   "B130",
+   "B143"
+  ],
+  "member_ids": [
+   "fashion-train-10703",
+   "fashion-train-11472",
+   "fashion-train-33816",
+   "fashion-train-20478",
+   "fashion-train-20658",
+   "fashion-train-26546",
+   "fashion-train-44613",
+   "fashion-train-46873",
+   "fashion-train-49481"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A36",
+  "child_ids": [
+   "B0",
+   "B54"
+  ],
+  "member_ids": [
+   "fashion-train-45833",
+   "fashion-train-19077"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A37",
+  "child_ids": [
+   "B23",
+   "B31",
+   "B33",
+   "B34",
+   "B38",
+   "B46",
+   "B84",
+   "B88",
+   "B124",
+   "B159",
+   "B198"
+  ],
+  "member_ids": [
+   "fashion-train-53019",
+   "fashion-train-01751",
+   "fashion-train-10311",
+   "fashion-train-16632",
+   "fashion-train-51578",
+   "fashion-train-46703",
+   "fashion-train-35618",
+   "fashion-train-02974",
+   "fashion-train-30735",
+   "fashion-train-22183",
+   "fashion-train-50447",
+   "fashion-train-57843",
+   "fashion-train-00540",
+   "fashion-train-03891",
+   "fashion-train-54367",
+   "fashion-train-58021",
+   "fashion-train-02290",
+   "fashion-train-14191",
+   "fashion-train-16846",
+   "fashion-train-20905",
+   "fashion-train-26227",
+   "fashion-train-27905",
+   "fashion-train-28355",
+   "fashion-train-34123",
+   "fashion-train-41569",
+   "fashion-train-45372",
+   "fashion-train-48713",
+   "fashion-train-49765",
+   "fashion-train-53483",
+   "fashion-train-54942",
+   "fashion-train-18220",
+   "fashion-train-37070",
+   "fashion-train-52956",
+   "fashion-train-55610",
+   "fashion-train-18399",
+   "fashion-train-23387",
+   "fashion-train-24982",
+   "fashion-train-28201",
+   "fashion-train-28344",
+   "fashion-train-36886",
+   "fashion-train-41129",
+   "fashion-train-50174",
+   "fashion-train-53464"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A38",
+  "child_ids": [
+   "B55",
+   "B81",
+   "B119",
+   "B150"
+  ],
+  "member_ids": [
+   "fashion-train-02530",
+   "fashion-train-08920",
+   "fashion-train-12733",
+   "fashion-train-12949",
+   "fashion-train-19186",
+   "fashion-train-45860",
+   "fashion-train-51818",
+   "fashion-train-11020",
+   "fashion-train-58433",
+   "fashion-train-34789",
+   "fashion-train-35655",
+   "fashion-train-46537",
+   "fashion-train-44694",
+   "fashion-train-52861"
+  ]
+ },
+ {
+  "level": 2,
+  "node_id": "A39",
+  "child_ids": [
+   "B9",
+   "B28",
+   "B29",
+   "B45",
+   "B50",
+   "B53",
+   "B60",
+   "B90",
+   "B103",
+   "B133",
+   "B163",
+   "B164",
+   "B167",
+   "B193"
+  ],
+  "member_ids": [
+   "fashion-train-04225",
+   "fashion-train-09626",
+   "fashion-train-13028",
+   "fashion-train-40552",
+   "fashion-train-49185",
+   "fashion-train-11527",
+   "fashion-train-40220",
+   "fashion-train-56610",
+   "fashion-train-14603",
+   "fashion-train-44164",
+   "fashion-train-08333",
+   "fashion-train-08544",
+   "fashion-train-29482",
+   "fashion-train-32339",
+   "fashion-train-35150",
+   "fashion-train-38521",
+   "fashion-train-38553",
+   "fashion-train-39979",
+   "fashion-train-49804",
+   "fashion-train-53254",
+   "fashion-train-56834",
+   "fashion-train-00524",
+   "fashion-train-33076",
+   "fashion-train-08504",
+   "fashion-train-15867",
+   "fashion-train-16642",
+   "fashion-train-20883",
+   "fashion-train-28382",
+   "fashion-train-30246",
+   "fashion-train-44510",
+   "fashion-train-36953",
+   "fashion-train-38933",
+   "fashion-train-41188",
+   "fashion-train-12540",
+   "fashion-train-22329",
+   "fashion-train-24805",
+   "fashion-train-57810",
+   "fashion-train-59205",
+   "fashion-train-39110",
+   "fashion-train-54960",
+   "fashion-train-01956",
+   "fashion-train-56729",
+   "fashion-train-02743",
+   "fashion-train-16115",
+   "fashion-train-25463",
+   "fashion-train-31734",
+   "fashion-train-02037",
+   "fashion-train-03050",
+   "fashion-train-04944",
+   "fashion-train-09294",
+   "fashion-train-14972",
+   "fashion-train-25866",
+   "fashion-train-33738",
+   "fashion-train-39944",
+   "fashion-train-50864",
+   "fashion-train-51854",
+   "fashion-train-53466",
+   "fashion-train-54627",
+   "fashion-train-55437",
+   "fashion-train-55740",
+   "fashion-train-02944",
+   "fashion-train-07680",
+   "fashion-train-09571",
+   "fashion-train-11626",
+   "fashion-train-12816",
+   "fashion-train-33057",
+   "fashion-train-34804",
+   "fashion-train-39296",
+   "fashion-train-40008",
+   "fashion-train-44004",
+   "fashion-train-50358",
+   "fashion-train-55506"
+  ]
+ }
+]

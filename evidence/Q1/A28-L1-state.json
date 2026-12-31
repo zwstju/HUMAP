@@ -1,0 +1,77 @@
+{
+  "mode": "pilot",
+  "dataset": "fashion",
+  "run": "r1",
+  "viewports": {
+    "humap": {
+      "x": -1736.8910492674263,
+      "y": -596.7621403940838,
+      "scale": 18.64357072811525
+    }
+  },
+  "method": "humap",
+  "k": 15,
+  "level": 1,
+  "path": [
+    "A28"
+  ],
+  "selectedIds": [
+    "fashion-train-15123",
+    "fashion-train-38026",
+    "fashion-train-03002",
+    "fashion-train-06357",
+    "fashion-train-15046",
+    "fashion-train-21628",
+    "fashion-train-31298",
+    "fashion-train-31378",
+    "fashion-train-32418",
+    "fashion-train-37564",
+    "fashion-train-51527",
+    "fashion-train-51874",
+    "fashion-train-53838",
+    "fashion-train-59740",
+    "fashion-train-42408",
+    "fashion-train-51909"
+  ],
+  "focusId": null,
+  "activeClass": null,
+  "hoverId": null,
+  "colorMode": "label",
+  "history": [
+    {
+      "mode": "pilot",
+      "dataset": "fashion",
+      "run": "r1",
+      "viewports": {},
+      "method": "humap",
+      "k": 15,
+      "level": 2,
+      "path": [],
+      "selectedIds": [
+        "fashion-train-15123",
+        "fashion-train-38026",
+        "fashion-train-03002",
+        "fashion-train-06357",
+        "fashion-train-15046",
+        "fashion-train-21628",
+        "fashion-train-31298",
+        "fashion-train-31378",
+        "fashion-train-32418",
+        "fashion-train-37564",
+        "fashion-train-51527",
+        "fashion-train-51874",
+        "fashion-train-53838",
+        "fashion-train-59740",
+        "fashion-train-42408",
+        "fashion-train-51909"
+      ],
+      "focusId": null,
+      "activeClass": null,
+      "hoverId": null,
+      "colorMode": "label"
+    }
+  ],
+  "locatedId": null,
+  "input_sha256": "e7e2d8fdd9505030c17cc6bd71aa33f373c54da30535e72c6e3c71180cbc025e",
+  "viewportFormat": "ui-core-svg"
+}

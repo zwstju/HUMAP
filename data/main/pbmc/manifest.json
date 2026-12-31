@@ -1,0 +1,14 @@
+{
+  "dataset": "pbmc",
+  "url": "https://scanpy.scverse.org/en/stable/generated/scanpy.datasets.pbmc3k_processed.html",
+  "n": 2638,
+  "dims": 30,
+  "source": "scanpy.datasets.pbmc3k_processed",
+  "version": "1.11.5",
+  "basis": "X_pca",
+  "annotation": "louvain reference",
+  "source_shape": [
+    2638,
+    1838
+  ]
+}

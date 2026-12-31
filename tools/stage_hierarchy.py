@@ -109,6 +109,12 @@ def stage(batch, local_baselines):
             shutil.copyfile(result / filename, target / filename)
     manifest.update(synthetic=False, input_sha256=meta["input_sha256"],
                     baseline_source="本地联调基线" if local_baselines else "组内交接基线")
+    write(target / "evidence-provenance.json", {
+        "methods": ["humap", "umap", "tsne"], "batch": batch, "thumbnails": manifest.get("thumbnails"),
+        "baseline_source": manifest["baseline_source"], "input_sha256": meta["input_sha256"]
+    })
+    write(target / "representatives.json", meta["representative_ids"])
+    manifest["representatives"] = "representatives.json"
     write(target / "manifest.json", manifest)
     print(batch, n, "samples verified")
     return dict(mode=mode, dataset=dataset, run=run)

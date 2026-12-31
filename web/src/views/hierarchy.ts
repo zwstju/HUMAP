@@ -118,3 +118,28 @@ const colors = ['#077c74', '#cf571c', '#6b52be', '#2582c0', '#bf416d',
 export function classColor(index: HierarchyIndex, label: string) {
   return colors[index.categories.indexOf(label) % colors.length]
 }
+
+/** Compare whole branches, independent of the current brush and class filter. */
+export function compareBranch(index:HierarchyIndex, nodeId:string, representatives:Record<string,string>) {
+  const parent=index.branches.get(nodeId)
+  if (!parent || parent.level<2) return null
+  function row(branch:Branch) {
+    const ids=new Set(branch.member_ids)
+    const representative=representatives[branch.node_id]
+    return {
+      branch, total:ids.size, representative,
+      label:ids.has(representative) ? index.labels.get(representative) : undefined,
+      parts:composition(ids,index).map(part=>({...part, fraction:part.n/ids.size}))
+    }
+  }
+  const whole=row(parent)
+  const children=[...new Set(parent.child_ids)].map(id=>row(index.branches.get(id)!))
+  const shared=new Set<string>(), seen=new Set<string>()
+  for (const child of children) for (const id of new Set(child.branch.member_ids)) {
+    if (seen.has(id)) shared.add(id)
+    seen.add(id)
+  }
+  const labels=new Set(children.map(c=>c.label))
+  const missing=labels.has(undefined) ? null : whole.parts.filter(p=>!labels.has(p.label))
+  return {whole, children, shared:shared.size, missing}
+}

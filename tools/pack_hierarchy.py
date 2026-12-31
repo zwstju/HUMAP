@@ -19,7 +19,7 @@ def pack(file):
     tables = {}
     for sub in ("fixture", "real"):
         for src in sorted((dist / sub).rglob("*.json")):
-            if not re.fullmatch(r'samples|levels|hierarchy|manifest|thumbnails|umap|tsne|humap-batches|(?:neighbors|quality)-(?:humap|tsne|umap)', src.stem):
+            if not re.fullmatch(r'representatives|samples|levels|hierarchy|manifest|thumbnails|umap|tsne|humap-batches|(?:neighbors|quality)-(?:humap|tsne|umap)', src.stem):
                 continue
             block = gzip.compress(src.read_bytes(), compresslevel=4, mtime=0)
             tables["/" + src.relative_to(dist).as_posix()] = base64.b64encode(block).decode()

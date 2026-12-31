@@ -1,0 +1,216 @@
+{
+  "pair": [
+    "Sandal",
+    "Sneaker"
+  ],
+  "before": {
+    "node_id": "A111",
+    "level": 2,
+    "xy": [
+      2.3983988761901855,
+      3.8201959133148193
+    ],
+    "representative_id": "fashion-train-18529",
+    "representative_label": "Sneaker",
+    "n": 31,
+    "counts": {
+      "Sandal": 21,
+      "Sneaker": 10
+    },
+    "shares": {
+      "Sandal": 0.6774193548387096,
+      "Sneaker": 0.3225806451612903
+    },
+    "member_ids": [
+      "fashion-train-01896",
+      "fashion-train-02633",
+      "fashion-train-02932",
+      "fashion-train-05157",
+      "fashion-train-06233",
+      "fashion-train-09427",
+      "fashion-train-10708",
+      "fashion-train-15443",
+      "fashion-train-16284",
+      "fashion-train-18529",
+      "fashion-train-23029",
+      "fashion-train-23145",
+      "fashion-train-25385",
+      "fashion-train-25534",
+      "fashion-train-25634",
+      "fashion-train-26498",
+      "fashion-train-26664",
+      "fashion-train-27746",
+      "fashion-train-28658",
+      "fashion-train-29928",
+      "fashion-train-31927",
+      "fashion-train-33301",
+      "fashion-train-34959",
+      "fashion-train-38922",
+      "fashion-train-40600",
+      "fashion-train-42944",
+      "fashion-train-45724",
+      "fashion-train-46042",
+      "fashion-train-49362",
+      "fashion-train-49574",
+      "fashion-train-58938"
+    ]
+  },
+  "after": [
+    {
+      "node_id": "B17",
+      "level": 1,
+      "xy": [
+        -5.644552707672119,
+        -1.7886388301849365
+      ],
+      "representative_id": "fashion-train-23145",
+      "representative_label": "Sneaker",
+      "n": 3,
+      "counts": {
+        "Sneaker": 3
+      },
+      "shares": {
+        "Sneaker": 1.0
+      },
+      "member_ids": [
+        "fashion-train-01896",
+        "fashion-train-06233",
+        "fashion-train-23145"
+      ]
+    },
+    {
+      "node_id": "B185",
+      "level": 1,
+      "xy": [
+        -4.931107044219971,
+        -1.8922897577285767
+      ],
+      "representative_id": "fashion-train-18529",
+      "representative_label": "Sneaker",
+      "n": 12,
+      "counts": {
+        "Sandal": 11,
+        "Sneaker": 1
+      },
+      "shares": {
+        "Sandal": 0.9166666666666666,
+        "Sneaker": 0.08333333333333333
+      },
+      "member_ids": [
+        "fashion-train-02633",
+        "fashion-train-02932",
+        "fashion-train-10708",
+        "fashion-train-15443",
+        "fashion-train-18529",
+        "fashion-train-23029",
+        "fashion-train-26664",
+        "fashion-train-28658",
+        "fashion-train-33301",
+        "fashion-train-42944",
+        "fashion-train-46042",
+        "fashion-train-49362"
+      ]
+    },
+    {
+      "node_id": "B355",
+      "level": 1,
+      "xy": [
+        -4.913172245025635,
+        -2.01452374458313
+      ],
+      "representative_id": "fashion-train-38922",
+      "representative_label": "Sneaker",
+      "n": 1,
+      "counts": {
+        "Sneaker": 1
+      },
+      "shares": {
+        "Sneaker": 1.0
+      },
+      "member_ids": [
+        "fashion-train-38922"
+      ]
+    },
+    {
+      "node_id": "B387",
+      "level": 1,
+      "xy": [
+        -5.148078918457031,
+        -1.7008213996887207
+      ],
+      "representative_id": "fashion-train-09427",
+      "representative_label": "Sneaker",
+      "n": 2,
+      "counts": {
+        "Sandal": 1,
+        "Sneaker": 1
+      },
+      "shares": {
+        "Sandal": 0.5,
+        "Sneaker": 0.5
+      },
+      "member_ids": [
+        "fashion-train-09427",
+        "fashion-train-34959"
+      ]
+    },
+    {
+      "node_id": "B989",
+      "level": 1,
+      "xy": [
+        -4.527294635772705,
+        -2.041536331176758
+      ],
+      "representative_id": "fashion-train-49574",
+      "representative_label": "Sneaker",
+      "n": 13,
+      "counts": {
+        "Sandal": 9,
+        "Sneaker": 4
+      },
+      "shares": {
+        "Sandal": 0.6923076923076923,
+        "Sneaker": 0.3076923076923077
+      },
+      "member_ids": [
+        "fashion-train-05157",
+        "fashion-train-16284",
+        "fashion-train-25385",
+        "fashion-train-25534",
+        "fashion-train-25634",
+        "fashion-train-26498",
+        "fashion-train-27746",
+        "fashion-train-29928",
+        "fashion-train-31927",
+        "fashion-train-40600",
+        "fashion-train-45724",
+        "fashion-train-49574",
+        "fashion-train-58938"
+      ]
+    }
+  ],
+  "representative_counts": {
+    "Sneaker": 5
+  },
+  "missing_representatives": [
+    "Sandal"
+  ],
+  "mixed_nodes": [
+    "B185",
+    "B387",
+    "B989"
+  ],
+  "mixed_members": 27,
+  "pure_nodes": {
+    "Sandal": [],
+    "Sneaker": [
+      "B17",
+      "B355"
+    ]
+  },
+  "max_within": {
+    "Sandal": null,
+    "Sneaker": 0.7654680762080576
+  },
+  "min_between": null
+}

@@ -1,0 +1,232 @@
+{
+  "pair": [
+    "Shirt",
+    "Coat"
+  ],
+  "before": {
+    "node_id": "A64",
+    "level": 2,
+    "xy": [
+      0.6831306219100952,
+      -5.279897689819336
+    ],
+    "representative_id": "fashion-train-20538",
+    "representative_label": "Coat",
+    "n": 19,
+    "counts": {
+      "Coat": 8,
+      "Pullover": 2,
+      "Shirt": 9
+    },
+    "shares": {
+      "Coat": 0.42105263157894735,
+      "Pullover": 0.10526315789473684,
+      "Shirt": 0.47368421052631576
+    },
+    "member_ids": [
+      "fashion-train-06761",
+      "fashion-train-06943",
+      "fashion-train-07550",
+      "fashion-train-07830",
+      "fashion-train-14025",
+      "fashion-train-20538",
+      "fashion-train-20888",
+      "fashion-train-21669",
+      "fashion-train-22001",
+      "fashion-train-27729",
+      "fashion-train-29254",
+      "fashion-train-31836",
+      "fashion-train-34905",
+      "fashion-train-40671",
+      "fashion-train-41253",
+      "fashion-train-44611",
+      "fashion-train-54824",
+      "fashion-train-58031",
+      "fashion-train-59889"
+    ]
+  },
+  "after": [
+    {
+      "node_id": "B440",
+      "level": 1,
+      "xy": [
+        7.793032169342041,
+        1.2094424962997437
+      ],
+      "representative_id": "fashion-train-58031",
+      "representative_label": "Coat",
+      "n": 1,
+      "counts": {
+        "Coat": 1
+      },
+      "shares": {
+        "Coat": 1.0
+      },
+      "member_ids": [
+        "fashion-train-58031"
+      ]
+    },
+    {
+      "node_id": "B571",
+      "level": 1,
+      "xy": [
+        7.557754993438721,
+        1.2981009483337402
+      ],
+      "representative_id": "fashion-train-20538",
+      "representative_label": "Coat",
+      "n": 7,
+      "counts": {
+        "Coat": 5,
+        "Pullover": 1,
+        "Shirt": 1
+      },
+      "shares": {
+        "Coat": 0.7142857142857143,
+        "Pullover": 0.14285714285714285,
+        "Shirt": 0.14285714285714285
+      },
+      "member_ids": [
+        "fashion-train-06943",
+        "fashion-train-14025",
+        "fashion-train-20538",
+        "fashion-train-29254",
+        "fashion-train-34905",
+        "fashion-train-41253",
+        "fashion-train-44611"
+      ]
+    },
+    {
+      "node_id": "B634",
+      "level": 1,
+      "xy": [
+        7.955190658569336,
+        0.9123028516769409
+      ],
+      "representative_id": "fashion-train-06761",
+      "representative_label": "Shirt",
+      "n": 2,
+      "counts": {
+        "Shirt": 2
+      },
+      "shares": {
+        "Shirt": 1.0
+      },
+      "member_ids": [
+        "fashion-train-06761",
+        "fashion-train-31836"
+      ]
+    },
+    {
+      "node_id": "B686",
+      "level": 1,
+      "xy": [
+        7.978163719177246,
+        0.9520133137702942
+      ],
+      "representative_id": "fashion-train-20888",
+      "representative_label": "Shirt",
+      "n": 3,
+      "counts": {
+        "Shirt": 3
+      },
+      "shares": {
+        "Shirt": 1.0
+      },
+      "member_ids": [
+        "fashion-train-07550",
+        "fashion-train-20888",
+        "fashion-train-59889"
+      ]
+    },
+    {
+      "node_id": "B837",
+      "level": 1,
+      "xy": [
+        8.078170776367188,
+        0.8986734747886658
+      ],
+      "representative_id": "fashion-train-21669",
+      "representative_label": "Shirt",
+      "n": 3,
+      "counts": {
+        "Shirt": 3
+      },
+      "shares": {
+        "Shirt": 1.0
+      },
+      "member_ids": [
+        "fashion-train-07830",
+        "fashion-train-21669",
+        "fashion-train-22001"
+      ]
+    },
+    {
+      "node_id": "B900",
+      "level": 1,
+      "xy": [
+        7.826528072357178,
+        1.2361809015274048
+      ],
+      "representative_id": "fashion-train-27729",
+      "representative_label": "Coat",
+      "n": 2,
+      "counts": {
+        "Coat": 2
+      },
+      "shares": {
+        "Coat": 1.0
+      },
+      "member_ids": [
+        "fashion-train-27729",
+        "fashion-train-40671"
+      ]
+    },
+    {
+      "node_id": "B917",
+      "level": 1,
+      "xy": [
+        7.7621750831604,
+        1.1005665063858032
+      ],
+      "representative_id": "fashion-train-54824",
+      "representative_label": "Pullover",
+      "n": 1,
+      "counts": {
+        "Pullover": 1
+      },
+      "shares": {
+        "Pullover": 1.0
+      },
+      "member_ids": [
+        "fashion-train-54824"
+      ]
+    }
+  ],
+  "representative_counts": {
+    "Coat": 3,
+    "Shirt": 3,
+    "Pullover": 1
+  },
+  "missing_representatives": [],
+  "mixed_nodes": [
+    "B571"
+  ],
+  "mixed_members": 7,
+  "pure_nodes": {
+    "Shirt": [
+      "B634",
+      "B686",
+      "B837"
+    ],
+    "Coat": [
+      "B440",
+      "B900"
+    ]
+  },
+  "max_within": {
+    "Shirt": 0.12373305656911614,
+    "Coat": 0.04285927942602467
+  },
+  "min_between": 0.3170859106964004
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "mnist",
+  "url": "https://keras.io/api/datasets/mnist/",
+  "n": 5000,
+  "dims": 784,
+  "split": "train",
+  "sample_seed": 42,
+  "per_class": 500,
+  "version": "3.8.0",
+  "basis": "pixels / 255",
+  "source_shape": [
+    60000,
+    28,
+    28
+  ]
+}
